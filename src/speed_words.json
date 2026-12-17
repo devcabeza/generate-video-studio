@@ -1,0 +1,457 @@
+[
+  {
+    "text": "¿Sabías",
+    "startMs": 0,
+    "endMs": 800
+  },
+  {
+    "text": "que",
+    "startMs": 800,
+    "endMs": 980
+  },
+  {
+    "text": "el",
+    "startMs": 980,
+    "endMs": 1080
+  },
+  {
+    "text": "navegador",
+    "startMs": 1080,
+    "endMs": 1560
+  },
+  {
+    "text": "internó",
+    "startMs": 1560,
+    "endMs": 2140
+  },
+  {
+    "text": "a",
+    "startMs": 2140,
+    "endMs": 2260
+  },
+  {
+    "text": "Instagram",
+    "startMs": 2260,
+    "endMs": 2720
+  },
+  {
+    "text": "más",
+    "startMs": 2720,
+    "endMs": 3060
+  },
+  {
+    "text": "del",
+    "startMs": 3060,
+    "endMs": 3180
+  },
+  {
+    "text": "40",
+    "startMs": 3180,
+    "endMs": 3540
+  },
+  {
+    "text": "%",
+    "startMs": 3540,
+    "endMs": 3960
+  },
+  {
+    "text": "de",
+    "startMs": 3960,
+    "endMs": 4240
+  },
+  {
+    "text": "tus",
+    "startMs": 4240,
+    "endMs": 4420
+  },
+  {
+    "text": "vistas",
+    "startMs": 4420,
+    "endMs": 4820
+  },
+  {
+    "text": "antes",
+    "startMs": 4820,
+    "endMs": 5160
+  },
+  {
+    "text": "de",
+    "startMs": 5160,
+    "endMs": 5300
+  },
+  {
+    "text": "que",
+    "startMs": 5300,
+    "endMs": 5420
+  },
+  {
+    "text": "cargan",
+    "startMs": 5420,
+    "endMs": 5660
+  },
+  {
+    "text": "la",
+    "startMs": 5660,
+    "endMs": 5840
+  },
+  {
+    "text": "página?",
+    "startMs": 5840,
+    "endMs": 6120
+  },
+  {
+    "text": "La",
+    "startMs": 6940,
+    "endMs": 7060
+  },
+  {
+    "text": "mayoría",
+    "startMs": 7060,
+    "endMs": 7300
+  },
+  {
+    "text": "de",
+    "startMs": 7300,
+    "endMs": 7700
+  },
+  {
+    "text": "herramientas",
+    "startMs": 7700,
+    "endMs": 8380
+  },
+  {
+    "text": "cargan",
+    "startMs": 8380,
+    "endMs": 8740
+  },
+  {
+    "text": "más",
+    "startMs": 8740,
+    "endMs": 9280
+  },
+  {
+    "text": "de",
+    "startMs": 9280,
+    "endMs": 9480
+  },
+  {
+    "text": "tres",
+    "startMs": 9480,
+    "endMs": 9740
+  },
+  {
+    "text": "megas",
+    "startMs": 9740,
+    "endMs": 10080
+  },
+  {
+    "text": "de",
+    "startMs": 10080,
+    "endMs": 10400
+  },
+  {
+    "text": "scripts",
+    "startMs": 10400,
+    "endMs": 10700
+  },
+  {
+    "text": "pesados.",
+    "startMs": 10700,
+    "endMs": 11220
+  },
+  {
+    "text": "Si",
+    "startMs": 11920,
+    "endMs": 12160
+  },
+  {
+    "text": "tardas",
+    "startMs": 12160,
+    "endMs": 12500
+  },
+  {
+    "text": "más",
+    "startMs": 12500,
+    "endMs": 12740
+  },
+  {
+    "text": "de",
+    "startMs": 12740,
+    "endMs": 12920
+  },
+  {
+    "text": "dos",
+    "startMs": 12920,
+    "endMs": 13080
+  },
+  {
+    "text": "segundos",
+    "startMs": 13080,
+    "endMs": 13520
+  },
+  {
+    "text": "el",
+    "startMs": 13520,
+    "endMs": 13960
+  },
+  {
+    "text": "usuario",
+    "startMs": 13960,
+    "endMs": 14340
+  },
+  {
+    "text": "se",
+    "startMs": 14340,
+    "endMs": 14740
+  },
+  {
+    "text": "desespera",
+    "startMs": 14740,
+    "endMs": 15280
+  },
+  {
+    "text": "y",
+    "startMs": 15280,
+    "endMs": 15480
+  },
+  {
+    "text": "cierra",
+    "startMs": 15480,
+    "endMs": 15680
+  },
+  {
+    "text": "la",
+    "startMs": 15680,
+    "endMs": 15860
+  },
+  {
+    "text": "pestaña.",
+    "startMs": 15860,
+    "endMs": 16320
+  },
+  {
+    "text": "Por",
+    "startMs": 16840,
+    "endMs": 17040
+  },
+  {
+    "text": "eso",
+    "startMs": 17040,
+    "endMs": 17280
+  },
+  {
+    "text": "construí",
+    "startMs": 17280,
+    "endMs": 17860
+  },
+  {
+    "text": "la",
+    "startMs": 17860,
+    "endMs": 18140
+  },
+  {
+    "text": "herramienta",
+    "startMs": 18140,
+    "endMs": 18720
+  },
+  {
+    "text": "GoFastBio",
+    "startMs": 18720,
+    "endMs": 19780
+  },
+  {
+    "text": "Tu",
+    "startMs": 20140,
+    "endMs": 20300
+  },
+  {
+    "text": "página",
+    "startMs": 20300,
+    "endMs": 20600
+  },
+  {
+    "text": "carga",
+    "startMs": 20600,
+    "endMs": 21040
+  },
+  {
+    "text": "conrenderizado",
+    "startMs": 21040,
+    "endMs": 22160
+  },
+  {
+    "text": "en",
+    "startMs": 22160,
+    "endMs": 22280
+  },
+  {
+    "text": "el",
+    "startMs": 22280,
+    "endMs": 22380
+  },
+  {
+    "text": "server",
+    "startMs": 22380,
+    "endMs": 22640
+  },
+  {
+    "text": "y",
+    "startMs": 22640,
+    "endMs": 23060
+  },
+  {
+    "text": "caché",
+    "startMs": 23060,
+    "endMs": 23440
+  },
+  {
+    "text": "en",
+    "startMs": 23440,
+    "endMs": 23660
+  },
+  {
+    "text": "memoria",
+    "startMs": 23660,
+    "endMs": 24040
+  },
+  {
+    "text": "en",
+    "startMs": 24040,
+    "endMs": 24280
+  },
+  {
+    "text": "menos",
+    "startMs": 24280,
+    "endMs": 24720
+  },
+  {
+    "text": "de",
+    "startMs": 24720,
+    "endMs": 25080
+  },
+  {
+    "text": "200",
+    "startMs": 25080,
+    "endMs": 25600
+  },
+  {
+    "text": "mil",
+    "startMs": 25600,
+    "endMs": 25920
+  },
+  {
+    "text": "segundos,",
+    "startMs": 25920,
+    "endMs": 26480
+  },
+  {
+    "text": "garantizando",
+    "startMs": 26480,
+    "endMs": 27560
+  },
+  {
+    "text": "que",
+    "startMs": 27560,
+    "endMs": 28080
+  },
+  {
+    "text": "nadie",
+    "startMs": 28080,
+    "endMs": 28580
+  },
+  {
+    "text": "pierda",
+    "startMs": 28580,
+    "endMs": 28980
+  },
+  {
+    "text": "tus",
+    "startMs": 28980,
+    "endMs": 29180
+  },
+  {
+    "text": "enlaces.",
+    "startMs": 29180,
+    "endMs": 29620
+  },
+  {
+    "text": "Comenta",
+    "startMs": 29960,
+    "endMs": 30500
+  },
+  {
+    "text": "RAPIDO",
+    "startMs": 30500,
+    "endMs": 30920
+  },
+  {
+    "text": "y",
+    "startMs": 30920,
+    "endMs": 31240
+  },
+  {
+    "text": "te",
+    "startMs": 31240,
+    "endMs": 31360
+  },
+  {
+    "text": "paso",
+    "startMs": 31360,
+    "endMs": 31680
+  },
+  {
+    "text": "el",
+    "startMs": 31680,
+    "endMs": 31960
+  },
+  {
+    "text": "acceso",
+    "startMs": 31960,
+    "endMs": 32360
+  },
+  {
+    "text": "para",
+    "startMs": 32360,
+    "endMs": 33020
+  },
+  {
+    "text": "que",
+    "startMs": 33020,
+    "endMs": 33220
+  },
+  {
+    "text": "mías",
+    "startMs": 33220,
+    "endMs": 33540
+  },
+  {
+    "text": "la",
+    "startMs": 33540,
+    "endMs": 33720
+  },
+  {
+    "text": "velocidad",
+    "startMs": 33720,
+    "endMs": 34100
+  },
+  {
+    "text": "de",
+    "startMs": 34100,
+    "endMs": 34580
+  },
+  {
+    "text": "tus",
+    "startMs": 34580,
+    "endMs": 34760
+  },
+  {
+    "text": "propios",
+    "startMs": 34760,
+    "endMs": 35120
+  },
+  {
+    "text": "perfiles.",
+    "startMs": 35120,
+    "endMs": 35520
+  }
+]

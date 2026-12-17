@@ -1,0 +1,807 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 260
+  },
+  {
+    "text": "mueve",
+    "startMs": 260,
+    "endMs": 520
+  },
+  {
+    "text": "es",
+    "startMs": 520,
+    "endMs": 660
+  },
+  {
+    "text": "tráfico",
+    "startMs": 660,
+    "endMs": 980
+  },
+  {
+    "text": "en",
+    "startMs": 980,
+    "endMs": 1060
+  },
+  {
+    "text": "tiempo",
+    "startMs": 1060,
+    "endMs": 1360
+  },
+  {
+    "text": "real,",
+    "startMs": 1360,
+    "endMs": 1740
+  },
+  {
+    "text": "con",
+    "startMs": 2000,
+    "endMs": 2100
+  },
+  {
+    "text": "web",
+    "startMs": 2100,
+    "endMs": 2320
+  },
+  {
+    "text": "sockets,",
+    "startMs": 2320,
+    "endMs": 2740
+  },
+  {
+    "text": "en",
+    "startMs": 3340,
+    "endMs": 3420
+  },
+  {
+    "text": "node",
+    "startMs": 3420,
+    "endMs": 3700
+  },
+  {
+    "text": "seguramente",
+    "startMs": 3700,
+    "endMs": 4420
+  },
+  {
+    "text": "estás",
+    "startMs": 4420,
+    "endMs": 4780
+  },
+  {
+    "text": "quemando",
+    "startMs": 4780,
+    "endMs": 5280
+  },
+  {
+    "text": "CPU",
+    "startMs": 5280,
+    "endMs": 5720
+  },
+  {
+    "text": "o",
+    "startMs": 5720,
+    "endMs": 6040
+  },
+  {
+    "text": "compilando",
+    "startMs": 6040,
+    "endMs": 6700
+  },
+  {
+    "text": "add",
+    "startMs": 6700,
+    "endMs": 7040
+  },
+  {
+    "text": "-ons",
+    "startMs": 7040,
+    "endMs": 7340
+  },
+  {
+    "text": "nativos",
+    "startMs": 7340,
+    "endMs": 7880
+  },
+  {
+    "text": "innecesarios.",
+    "startMs": 7880,
+    "endMs": 8720
+  },
+  {
+    "text": "Hasta",
+    "startMs": 8940,
+    "endMs": 9200
+  },
+  {
+    "text": "ahora,",
+    "startMs": 9200,
+    "endMs": 9500
+  },
+  {
+    "text": "en",
+    "startMs": 9860,
+    "endMs": 10040
+  },
+  {
+    "text": "mascarar",
+    "startMs": 10040,
+    "endMs": 10500
+  },
+  {
+    "text": "frames",
+    "startMs": 10500,
+    "endMs": 10900
+  },
+  {
+    "text": "en",
+    "startMs": 10900,
+    "endMs": 11240
+  },
+  {
+    "text": "Shavascript",
+    "startMs": 11240,
+    "endMs": 11740
+  },
+  {
+    "text": "puro",
+    "startMs": 11740,
+    "endMs": 12160
+  },
+  {
+    "text": "disparaba",
+    "startMs": 12160,
+    "endMs": 13080
+  },
+  {
+    "text": "la",
+    "startMs": 13080,
+    "endMs": 13360
+  },
+  {
+    "text": "latencia",
+    "startMs": 13360,
+    "endMs": 13800
+  },
+  {
+    "text": "y",
+    "startMs": 13800,
+    "endMs": 14220
+  },
+  {
+    "text": "evitarlo",
+    "startMs": 14220,
+    "endMs": 14660
+  },
+  {
+    "text": "te",
+    "startMs": 14660,
+    "endMs": 14780
+  },
+  {
+    "text": "obligaba",
+    "startMs": 14780,
+    "endMs": 15240
+  },
+  {
+    "text": "a",
+    "startMs": 15240,
+    "endMs": 15420
+  },
+  {
+    "text": "mantener",
+    "startMs": 15420,
+    "endMs": 15740
+  },
+  {
+    "text": "dependencias",
+    "startMs": 15740,
+    "endMs": 16420
+  },
+  {
+    "text": "nativas",
+    "startMs": 16420,
+    "endMs": 16980
+  },
+  {
+    "text": "que",
+    "startMs": 16980,
+    "endMs": 17540
+  },
+  {
+    "text": "complican",
+    "startMs": 17540,
+    "endMs": 18220
+  },
+  {
+    "text": "cada",
+    "startMs": 18220,
+    "endMs": 18600
+  },
+  {
+    "text": "build",
+    "startMs": 18600,
+    "endMs": 19000
+  },
+  {
+    "text": "en",
+    "startMs": 19000,
+    "endMs": 19540
+  },
+  {
+    "text": "Docker.",
+    "startMs": 19540,
+    "endMs": 19820
+  },
+  {
+    "text": "No",
+    "startMs": 20140,
+    "endMs": 20360
+  },
+  {
+    "text": "de",
+    "startMs": 20360,
+    "endMs": 20520
+  },
+  {
+    "text": "26",
+    "startMs": 20520,
+    "endMs": 21180
+  },
+  {
+    "text": ".2",
+    "startMs": 21180,
+    "endMs": 21900
+  },
+  {
+    "text": "acaba",
+    "startMs": 21900,
+    "endMs": 22180
+  },
+  {
+    "text": "de",
+    "startMs": 22180,
+    "endMs": 22360
+  },
+  {
+    "text": "resolverlo",
+    "startMs": 22360,
+    "endMs": 22940
+  },
+  {
+    "text": "en",
+    "startMs": 22940,
+    "endMs": 23040
+  },
+  {
+    "text": "el",
+    "startMs": 23040,
+    "endMs": 23180
+  },
+  {
+    "text": "núcleo",
+    "startMs": 23180,
+    "endMs": 23640
+  },
+  {
+    "text": "y",
+    "startMs": 23640,
+    "endMs": 23820
+  },
+  {
+    "text": "doles",
+    "startMs": 23820,
+    "endMs": 24120
+  },
+  {
+    "text": "ya",
+    "startMs": 24120,
+    "endMs": 24520
+  },
+  {
+    "text": "lo",
+    "startMs": 24520,
+    "endMs": 24680
+  },
+  {
+    "text": "adopto.",
+    "startMs": 24680,
+    "endMs": 25040
+  },
+  {
+    "text": "Primero,",
+    "startMs": 25220,
+    "endMs": 25560
+  },
+  {
+    "text": "websockmas",
+    "startMs": 25560,
+    "endMs": 26360
+  },
+  {
+    "text": "y",
+    "startMs": 26360,
+    "endMs": 26680
+  },
+  {
+    "text": "websock",
+    "startMs": 26680,
+    "endMs": 27180
+  },
+  {
+    "text": "un",
+    "startMs": 27180,
+    "endMs": 27380
+  },
+  {
+    "text": "mask,",
+    "startMs": 27380,
+    "endMs": 27740
+  },
+  {
+    "text": "ahora",
+    "startMs": 28240,
+    "endMs": 28380
+  },
+  {
+    "text": "vienen",
+    "startMs": 28380,
+    "endMs": 28700
+  },
+  {
+    "text": "integradas",
+    "startMs": 28700,
+    "endMs": 29320
+  },
+  {
+    "text": "directamente",
+    "startMs": 29320,
+    "endMs": 29840
+  },
+  {
+    "text": "en",
+    "startMs": 29840,
+    "endMs": 30420
+  },
+  {
+    "text": "el",
+    "startMs": 30420,
+    "endMs": 30560
+  },
+  {
+    "text": "módulo",
+    "startMs": 30560,
+    "endMs": 30940
+  },
+  {
+    "text": "HTTP.",
+    "startMs": 30940,
+    "endMs": 31440
+  },
+  {
+    "text": "Segundo,",
+    "startMs": 32280,
+    "endMs": 32860
+  },
+  {
+    "text": "en",
+    "startMs": 33200,
+    "endMs": 33480
+  },
+  {
+    "text": "frames",
+    "startMs": 33480,
+    "endMs": 33700
+  },
+  {
+    "text": "de",
+    "startMs": 33700,
+    "endMs": 33900
+  },
+  {
+    "text": "tamaño",
+    "startMs": 33900,
+    "endMs": 34260
+  },
+  {
+    "text": "realista",
+    "startMs": 34260,
+    "endMs": 34820
+  },
+  {
+    "text": "son",
+    "startMs": 34820,
+    "endMs": 35060
+  },
+  {
+    "text": "hasta",
+    "startMs": 35060,
+    "endMs": 35480
+  },
+  {
+    "text": "50",
+    "startMs": 35480,
+    "endMs": 35860
+  },
+  {
+    "text": "veces",
+    "startMs": 35860,
+    "endMs": 36320
+  },
+  {
+    "text": "más",
+    "startMs": 36320,
+    "endMs": 36560
+  },
+  {
+    "text": "rápidas",
+    "startMs": 36560,
+    "endMs": 37000
+  },
+  {
+    "text": "que",
+    "startMs": 37000,
+    "endMs": 37240
+  },
+  {
+    "text": "el",
+    "startMs": 37240,
+    "endMs": 37500
+  },
+  {
+    "text": "fallback",
+    "startMs": 37500,
+    "endMs": 37900
+  },
+  {
+    "text": "anterior.",
+    "startMs": 37900,
+    "endMs": 38440
+  },
+  {
+    "text": "Tercero,",
+    "startMs": 38800,
+    "endMs": 39380
+  },
+  {
+    "text": "adiós",
+    "startMs": 39460,
+    "endMs": 39700
+  },
+  {
+    "text": "a",
+    "startMs": 39700,
+    "endMs": 39820
+  },
+  {
+    "text": "compilar",
+    "startMs": 39820,
+    "endMs": 40300
+  },
+  {
+    "text": "binarios",
+    "startMs": 40300,
+    "endMs": 40720
+  },
+  {
+    "text": "nativos",
+    "startMs": 40720,
+    "endMs": 41200
+  },
+  {
+    "text": "en",
+    "startMs": 41200,
+    "endMs": 41560
+  },
+  {
+    "text": "tu",
+    "startMs": 41560,
+    "endMs": 41720
+  },
+  {
+    "text": "pipeline.",
+    "startMs": 41720,
+    "endMs": 42100
+  },
+  {
+    "text": "En",
+    "startMs": 42560,
+    "endMs": 42720
+  },
+  {
+    "text": "backend",
+    "startMs": 42720,
+    "endMs": 42960
+  },
+  {
+    "text": "de",
+    "startMs": 42960,
+    "endMs": 43240
+  },
+  {
+    "text": "chat,",
+    "startMs": 43240,
+    "endMs": 43520
+  },
+  {
+    "text": "telemetría",
+    "startMs": 44080,
+    "endMs": 44660
+  },
+  {
+    "text": "o",
+    "startMs": 44660,
+    "endMs": 45000
+  },
+  {
+    "text": "streaming",
+    "startMs": 45000,
+    "endMs": 45500
+  },
+  {
+    "text": "sobre",
+    "startMs": 45500,
+    "endMs": 45960
+  },
+  {
+    "text": "Kubernetes",
+    "startMs": 45960,
+    "endMs": 46500
+  },
+  {
+    "text": "y",
+    "startMs": 46500,
+    "endMs": 46880
+  },
+  {
+    "text": "Docker,",
+    "startMs": 46880,
+    "endMs": 47120
+  },
+  {
+    "text": "esto",
+    "startMs": 47520,
+    "endMs": 47780
+  },
+  {
+    "text": "libera",
+    "startMs": 47780,
+    "endMs": 48140
+  },
+  {
+    "text": "CPU",
+    "startMs": 48140,
+    "endMs": 48500
+  },
+  {
+    "text": "y",
+    "startMs": 48500,
+    "endMs": 48920
+  },
+  {
+    "text": "simplifica",
+    "startMs": 48920,
+    "endMs": 49480
+  },
+  {
+    "text": "tus",
+    "startMs": 49480,
+    "endMs": 49720
+  },
+  {
+    "text": "contenedores",
+    "startMs": 49720,
+    "endMs": 50320
+  },
+  {
+    "text": "al",
+    "startMs": 50320,
+    "endMs": 50520
+  },
+  {
+    "text": "instante.",
+    "startMs": 50520,
+    "endMs": 50980
+  },
+  {
+    "text": "Eso",
+    "startMs": 51140,
+    "endMs": 51300
+  },
+  {
+    "text": "sí,",
+    "startMs": 51300,
+    "endMs": 51520
+  },
+  {
+    "text": "en",
+    "startMs": 51740,
+    "endMs": 51880
+  },
+  {
+    "text": "mensajes",
+    "startMs": 51880,
+    "endMs": 52300
+  },
+  {
+    "text": "menores",
+    "startMs": 52300,
+    "endMs": 52760
+  },
+  {
+    "text": "a",
+    "startMs": 52760,
+    "endMs": 53080
+  },
+  {
+    "text": "30",
+    "startMs": 53080,
+    "endMs": 53500
+  },
+  {
+    "text": "y",
+    "startMs": 53500,
+    "endMs": 53760
+  },
+  {
+    "text": "2",
+    "startMs": 53760,
+    "endMs": 53960
+  },
+  {
+    "text": "bytes",
+    "startMs": 53960,
+    "endMs": 54160
+  },
+  {
+    "text": "resulta",
+    "startMs": 54160,
+    "endMs": 54960
+  },
+  {
+    "text": "más",
+    "startMs": 54960,
+    "endMs": 55140
+  },
+  {
+    "text": "lento",
+    "startMs": 55140,
+    "endMs": 55440
+  },
+  {
+    "text": "que",
+    "startMs": 55440,
+    "endMs": 55600
+  },
+  {
+    "text": "javascript",
+    "startMs": 55600,
+    "endMs": 56100
+  },
+  {
+    "text": "puro",
+    "startMs": 56100,
+    "endMs": 56460
+  },
+  {
+    "text": "y",
+    "startMs": 56460,
+    "endMs": 57020
+  },
+  {
+    "text": "tiene",
+    "startMs": 57020,
+    "endMs": 57220
+  },
+  {
+    "text": "rechazo",
+    "startMs": 57220,
+    "endMs": 57720
+  },
+  {
+    "text": "de",
+    "startMs": 57720,
+    "endMs": 57860
+  },
+  {
+    "text": "estritos",
+    "startMs": 57860,
+    "endMs": 58200
+  },
+  {
+    "text": "documentados.",
+    "startMs": 58200,
+    "endMs": 59080
+  },
+  {
+    "text": "Todavía",
+    "startMs": 59340,
+    "endMs": 59600
+  },
+  {
+    "text": "instala",
+    "startMs": 59600,
+    "endMs": 60020
+  },
+  {
+    "text": "add",
+    "startMs": 60020,
+    "endMs": 60500
+  },
+  {
+    "text": "-ons",
+    "startMs": 60500,
+    "endMs": 60600
+  },
+  {
+    "text": "nativos",
+    "startMs": 60600,
+    "endMs": 61120
+  },
+  {
+    "text": "para",
+    "startMs": 61120,
+    "endMs": 61700
+  },
+  {
+    "text": "websockets",
+    "startMs": 61700,
+    "endMs": 62360
+  },
+  {
+    "text": "o",
+    "startMs": 62360,
+    "endMs": 62700
+  },
+  {
+    "text": "ya",
+    "startMs": 62700,
+    "endMs": 62880
+  },
+  {
+    "text": "planeas",
+    "startMs": 62880,
+    "endMs": 63260
+  },
+  {
+    "text": "actualizar",
+    "startMs": 63260,
+    "endMs": 63760
+  },
+  {
+    "text": "tu",
+    "startMs": 63760,
+    "endMs": 63940
+  },
+  {
+    "text": "runtime.",
+    "startMs": 63940,
+    "endMs": 64280
+  },
+  {
+    "text": "Te",
+    "startMs": 65120,
+    "endMs": 65340
+  },
+  {
+    "text": "leo",
+    "startMs": 65340,
+    "endMs": 65480
+  },
+  {
+    "text": "en",
+    "startMs": 65480,
+    "endMs": 65540
+  },
+  {
+    "text": "los",
+    "startMs": 65540,
+    "endMs": 65660
+  },
+  {
+    "text": "comentarios.",
+    "startMs": 65660,
+    "endMs": 66000
+  }
+]

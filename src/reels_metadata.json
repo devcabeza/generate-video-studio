@@ -1,0 +1,56 @@
+{
+  "node_websocket_masking": {
+    "title": "WebSockets Nativo en Node 26.12",
+    "cta_keyword": "UPGRADE",
+    "duration_sec": 66.346125,
+    "duration_frames": 1990,
+    "words_count": 161,
+    "parts": [
+      {
+        "file": "part1.wav",
+        "duration_sec": 8.840417,
+        "frames": 265
+      },
+      {
+        "file": "part2.wav",
+        "duration_sec": 11.160125,
+        "frames": 335
+      },
+      {
+        "file": "part3.wav",
+        "duration_sec": 5.150833,
+        "frames": 155
+      },
+      {
+        "file": "part4.wav",
+        "duration_sec": 6.619792,
+        "frames": 199
+      },
+      {
+        "file": "part5.wav",
+        "duration_sec": 6.8075,
+        "frames": 204
+      },
+      {
+        "file": "part6.wav",
+        "duration_sec": 3.772458,
+        "frames": 113
+      },
+      {
+        "file": "part7.wav",
+        "duration_sec": 8.723208,
+        "frames": 262
+      },
+      {
+        "file": "part8.wav",
+        "duration_sec": 8.155667,
+        "frames": 245
+      },
+      {
+        "file": "part9.wav",
+        "duration_sec": 7.116125,
+        "frames": 213
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "spof": {
+    "composition": "SendrixSpofReel",
+    "title": "El SPOF Invisible de tu SaaS",
+    "total_frames": 2398,
+    "words_count": 205,
+    "scene_durations": {
+      "hook": 230,
+      "conflict": 534,
+      "pillars": 1158,
+      "cta": 476
+    },
+    "parts": [
+      {
+        "file": "part1.wav",
+        "duration_sec": 7.65575,
+        "frames": 230
+      },
+      {
+        "file": "part2.wav",
+        "duration_sec": 17.795625,
+        "frames": 534
+      },
+      {
+        "file": "part3.wav",
+        "duration_sec": 38.586167,
+        "frames": 1158
+      },
+      {
+        "file": "part4.wav",
+        "duration_sec": 15.852458,
+        "frames": 476
+      }
+    ]
+  },
+  "architecture": {
+    "composition": "SendrixArchitectureReel",
+    "title": "Failover sin Migrar de Proveedor",
+    "total_frames": 2211,
+    "words_count": 195,
+    "scene_durations": {
+      "hook": 226,
+      "conflict": 444,
+      "pillars": 1099,
+      "cta": 442
+    },
+    "parts": [
+      {
+        "file": "part1.wav",
+        "duration_sec": 7.5395,
+        "frames": 226
+      },
+      {
+        "file": "part2.wav",
+        "duration_sec": 14.791958,
+        "frames": 444
+      },
+      {
+        "file": "part3.wav",
+        "duration_sec": 36.625542,
+        "frames": 1099
+      },
+      {
+        "file": "part4.wav",
+        "duration_sec": 14.722042,
+        "frames": 442
+      }
+    ]
+  },
+  "security": {
+    "composition": "SendrixSecurityReel",
+    "title": "Seguridad y Zero-Log Payloads",
+    "total_frames": 2206,
+    "words_count": 195,
+    "scene_durations": {
+      "hook": 214,
+      "conflict": 502,
+      "pillars": 959,
+      "cta": 531
+    },
+    "parts": [
+      {
+        "file": "part1.wav",
+        "duration_sec": 7.122417,
+        "frames": 214
+      },
+      {
+        "file": "part2.wav",
+        "duration_sec": 16.717125,
+        "frames": 502
+      },
+      {
+        "file": "part3.wav",
+        "duration_sec": 31.956042,
+        "frames": 959
+      },
+      {
+        "file": "part4.wav",
+        "duration_sec": 17.705,
+        "frames": 531
+      }
+    ]
+  },
+  "pricing": {
+    "composition": "SendrixPricingReel",
+    "title": "Sandbox Gratis y Early Bird LTD",
+    "total_frames": 2342,
+    "words_count": 207,
+    "scene_durations": {
+      "hook": 184,
+      "conflict": 523,
+      "pillars": 1131,
+      "cta": 504
+    },
+    "parts": [
+      {
+        "file": "part1.wav",
+        "duration_sec": 6.132208,
+        "frames": 184
+      },
+      {
+        "file": "part2.wav",
+        "duration_sec": 17.442625,
+        "frames": 523
+      },
+      {
+        "file": "part3.wav",
+        "duration_sec": 37.713208,
+        "frames": 1131
+      },
+      {
+        "file": "part4.wav",
+        "duration_sec": 16.8095,
+        "frames": 504
+      }
+    ]
+  }
+}

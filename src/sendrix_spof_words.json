@@ -1,0 +1,1027 @@
+[
+  {
+    "text": "¿Qué",
+    "startMs": 0,
+    "endMs": 280
+  },
+  {
+    "text": "pasa",
+    "startMs": 280,
+    "endMs": 520
+  },
+  {
+    "text": "realmente",
+    "startMs": 520,
+    "endMs": 1000
+  },
+  {
+    "text": "en",
+    "startMs": 1000,
+    "endMs": 1560
+  },
+  {
+    "text": "tus",
+    "startMs": 1560,
+    "endMs": 1780
+  },
+  {
+    "text": "SaaS",
+    "startMs": 1780,
+    "endMs": 2060
+  },
+  {
+    "text": "durante",
+    "startMs": 2060,
+    "endMs": 2540
+  },
+  {
+    "text": "los",
+    "startMs": 2540,
+    "endMs": 2720
+  },
+  {
+    "text": "primeros",
+    "startMs": 2720,
+    "endMs": 3320
+  },
+  {
+    "text": "15",
+    "startMs": 3320,
+    "endMs": 3640
+  },
+  {
+    "text": "minutos",
+    "startMs": 3640,
+    "endMs": 4080
+  },
+  {
+    "text": "cuando",
+    "startMs": 4080,
+    "endMs": 4560
+  },
+  {
+    "text": "Resend",
+    "startMs": 4560,
+    "endMs": 5360
+  },
+  {
+    "text": "o",
+    "startMs": 5360,
+    "endMs": 5700
+  },
+  {
+    "text": "SendGrid",
+    "startMs": 5700,
+    "endMs": 6140
+  },
+  {
+    "text": "devuelven",
+    "startMs": 6140,
+    "endMs": 6680
+  },
+  {
+    "text": "error",
+    "startMs": 6680,
+    "endMs": 6920
+  },
+  {
+    "text": "500?",
+    "startMs": 6920,
+    "endMs": 7180
+  },
+  {
+    "text": "La",
+    "startMs": 7900,
+    "endMs": 8100
+  },
+  {
+    "text": "solución",
+    "startMs": 8100,
+    "endMs": 8540
+  },
+  {
+    "text": "obvia",
+    "startMs": 8540,
+    "endMs": 9100
+  },
+  {
+    "text": "es",
+    "startMs": 9100,
+    "endMs": 9480
+  },
+  {
+    "text": "confiar",
+    "startMs": 9480,
+    "endMs": 9880
+  },
+  {
+    "text": "en",
+    "startMs": 9880,
+    "endMs": 10100
+  },
+  {
+    "text": "un",
+    "startMs": 10100,
+    "endMs": 10260
+  },
+  {
+    "text": "solo",
+    "startMs": 10260,
+    "endMs": 10620
+  },
+  {
+    "text": "proveedor",
+    "startMs": 10620,
+    "endMs": 11100
+  },
+  {
+    "text": "grande",
+    "startMs": 11100,
+    "endMs": 11540
+  },
+  {
+    "text": "y",
+    "startMs": 11540,
+    "endMs": 12240
+  },
+  {
+    "text": "asumir",
+    "startMs": 12240,
+    "endMs": 12760
+  },
+  {
+    "text": "que",
+    "startMs": 12760,
+    "endMs": 13100
+  },
+  {
+    "text": "nunca",
+    "startMs": 13100,
+    "endMs": 13540
+  },
+  {
+    "text": "se",
+    "startMs": 13540,
+    "endMs": 13820
+  },
+  {
+    "text": "va",
+    "startMs": 13820,
+    "endMs": 13980
+  },
+  {
+    "text": "a",
+    "startMs": 13980,
+    "endMs": 14140
+  },
+  {
+    "text": "caer",
+    "startMs": 14140,
+    "endMs": 14480
+  },
+  {
+    "text": "el",
+    "startMs": 14480,
+    "endMs": 15260
+  },
+  {
+    "text": "problema",
+    "startMs": 15260,
+    "endMs": 15640
+  },
+  {
+    "text": "es",
+    "startMs": 15640,
+    "endMs": 15940
+  },
+  {
+    "text": "que",
+    "startMs": 15940,
+    "endMs": 16040
+  },
+  {
+    "text": "a",
+    "startMs": 16040,
+    "endMs": 16100
+  },
+  {
+    "text": "los",
+    "startMs": 16100,
+    "endMs": 16219
+  },
+  {
+    "text": "gigantes",
+    "startMs": 16219,
+    "endMs": 16620
+  },
+  {
+    "text": "sufren",
+    "startMs": 16620,
+    "endMs": 16960
+  },
+  {
+    "text": "de",
+    "startMs": 16960,
+    "endMs": 17120
+  },
+  {
+    "text": "gradación",
+    "startMs": 17120,
+    "endMs": 17560
+  },
+  {
+    "text": "de",
+    "startMs": 17560,
+    "endMs": 17720
+  },
+  {
+    "text": "red",
+    "startMs": 17720,
+    "endMs": 17900
+  },
+  {
+    "text": "o",
+    "startMs": 17900,
+    "endMs": 18160
+  },
+  {
+    "text": "latencias",
+    "startMs": 18160,
+    "endMs": 18560
+  },
+  {
+    "text": "de",
+    "startMs": 18560,
+    "endMs": 18760
+  },
+  {
+    "text": "12",
+    "startMs": 18760,
+    "endMs": 18960
+  },
+  {
+    "text": "segundos.",
+    "startMs": 18960,
+    "endMs": 19480
+  },
+  {
+    "text": "Cuando",
+    "startMs": 20000,
+    "endMs": 20220
+  },
+  {
+    "text": "eso",
+    "startMs": 20220,
+    "endMs": 20460
+  },
+  {
+    "text": "pasa,",
+    "startMs": 20460,
+    "endMs": 20860
+  },
+  {
+    "text": "tus",
+    "startMs": 21220,
+    "endMs": 21320
+  },
+  {
+    "text": "workers",
+    "startMs": 21320,
+    "endMs": 21640
+  },
+  {
+    "text": "se",
+    "startMs": 21640,
+    "endMs": 21860
+  },
+  {
+    "text": "saturan,",
+    "startMs": 21860,
+    "endMs": 22360
+  },
+  {
+    "text": "tu",
+    "startMs": 22640,
+    "endMs": 22660
+  },
+  {
+    "text": "cola",
+    "startMs": 22660,
+    "endMs": 22840
+  },
+  {
+    "text": "explota",
+    "startMs": 22840,
+    "endMs": 23300
+  },
+  {
+    "text": "y",
+    "startMs": 23300,
+    "endMs": 23520
+  },
+  {
+    "text": "tus",
+    "startMs": 23520,
+    "endMs": 23700
+  },
+  {
+    "text": "correos",
+    "startMs": 23700,
+    "endMs": 24000
+  },
+  {
+    "text": "críticos",
+    "startMs": 24000,
+    "endMs": 24440
+  },
+  {
+    "text": "se",
+    "startMs": 24440,
+    "endMs": 24620
+  },
+  {
+    "text": "quedan",
+    "startMs": 24620,
+    "endMs": 24860
+  },
+  {
+    "text": "atrapados.",
+    "startMs": 24860,
+    "endMs": 25380
+  },
+  {
+    "text": "En",
+    "startMs": 25520,
+    "endMs": 25620
+  },
+  {
+    "text": "producción,",
+    "startMs": 25620,
+    "endMs": 26000
+  },
+  {
+    "text": "esos",
+    "startMs": 26440,
+    "endMs": 26560
+  },
+  {
+    "text": "15",
+    "startMs": 26560,
+    "endMs": 26820
+  },
+  {
+    "text": "minutos",
+    "startMs": 26820,
+    "endMs": 27220
+  },
+  {
+    "text": "te",
+    "startMs": 27220,
+    "endMs": 27500
+  },
+  {
+    "text": "golpean",
+    "startMs": 27500,
+    "endMs": 27920
+  },
+  {
+    "text": "en",
+    "startMs": 27920,
+    "endMs": 28060
+  },
+  {
+    "text": "tres",
+    "startMs": 28060,
+    "endMs": 28260
+  },
+  {
+    "text": "frentes.",
+    "startMs": 28260,
+    "endMs": 28800
+  },
+  {
+    "text": "Uno,",
+    "startMs": 29240,
+    "endMs": 29580
+  },
+  {
+    "text": "pierdes",
+    "startMs": 29880,
+    "endMs": 30140
+  },
+  {
+    "text": "Logins",
+    "startMs": 30140,
+    "endMs": 30560
+  },
+  {
+    "text": "y",
+    "startMs": 30560,
+    "endMs": 30740
+  },
+  {
+    "text": "Magic",
+    "startMs": 30740,
+    "endMs": 30980
+  },
+  {
+    "text": "Links,",
+    "startMs": 30980,
+    "endMs": 31280
+  },
+  {
+    "text": "lo",
+    "startMs": 31780,
+    "endMs": 31880
+  },
+  {
+    "text": "que",
+    "startMs": 31880,
+    "endMs": 32000
+  },
+  {
+    "text": "puede",
+    "startMs": 32000,
+    "endMs": 32240
+  },
+  {
+    "text": "golpear",
+    "startMs": 32240,
+    "endMs": 32840
+  },
+  {
+    "text": "hasta",
+    "startMs": 32840,
+    "endMs": 33300
+  },
+  {
+    "text": "un",
+    "startMs": 33300,
+    "endMs": 33500
+  },
+  {
+    "text": "30",
+    "startMs": 33500,
+    "endMs": 33860
+  },
+  {
+    "text": "y",
+    "startMs": 33860,
+    "endMs": 34180
+  },
+  {
+    "text": "2",
+    "startMs": 34180,
+    "endMs": 34380
+  },
+  {
+    "text": "%",
+    "startMs": 34380,
+    "endMs": 34720
+  },
+  {
+    "text": "de",
+    "startMs": 34720,
+    "endMs": 35000
+  },
+  {
+    "text": "tu",
+    "startMs": 35000,
+    "endMs": 35020
+  },
+  {
+    "text": "retención",
+    "startMs": 35020,
+    "endMs": 35440
+  },
+  {
+    "text": "activa.",
+    "startMs": 35440,
+    "endMs": 36020
+  },
+  {
+    "text": "Dos,",
+    "startMs": 36380,
+    "endMs": 36640
+  },
+  {
+    "text": "se",
+    "startMs": 37060,
+    "endMs": 37080
+  },
+  {
+    "text": "rompen",
+    "startMs": 37080,
+    "endMs": 37440
+  },
+  {
+    "text": "confirmaciones",
+    "startMs": 37440,
+    "endMs": 38260
+  },
+  {
+    "text": "de",
+    "startMs": 38260,
+    "endMs": 38520
+  },
+  {
+    "text": "pago",
+    "startMs": 38520,
+    "endMs": 38760
+  },
+  {
+    "text": "y",
+    "startMs": 38760,
+    "endMs": 38860
+  },
+  {
+    "text": "facturas.",
+    "startMs": 38860,
+    "endMs": 39300
+  },
+  {
+    "text": "Provocando",
+    "startMs": 39640,
+    "endMs": 40060
+  },
+  {
+    "text": "carritos",
+    "startMs": 40060,
+    "endMs": 40480
+  },
+  {
+    "text": "abandonados",
+    "startMs": 40480,
+    "endMs": 41200
+  },
+  {
+    "text": "en",
+    "startMs": 41200,
+    "endMs": 41540
+  },
+  {
+    "text": "pleno",
+    "startMs": 41540,
+    "endMs": 41860
+  },
+  {
+    "text": "checkout,",
+    "startMs": 41860,
+    "endMs": 42280
+  },
+  {
+    "text": "tres",
+    "startMs": 43080,
+    "endMs": 43300
+  },
+  {
+    "text": "tenderas",
+    "startMs": 43300,
+    "endMs": 43900
+  },
+  {
+    "text": "del",
+    "startMs": 43900,
+    "endMs": 44080
+  },
+  {
+    "text": "fallo",
+    "startMs": 44080,
+    "endMs": 44440
+  },
+  {
+    "text": "por",
+    "startMs": 44440,
+    "endMs": 44620
+  },
+  {
+    "text": "un",
+    "startMs": 44620,
+    "endMs": 44760
+  },
+  {
+    "text": "cliente",
+    "startMs": 44760,
+    "endMs": 45100
+  },
+  {
+    "text": "nojado",
+    "startMs": 45100,
+    "endMs": 45540
+  },
+  {
+    "text": "y",
+    "startMs": 45540,
+    "endMs": 45640
+  },
+  {
+    "text": "no",
+    "startMs": 45640,
+    "endMs": 45740
+  },
+  {
+    "text": "por",
+    "startMs": 45740,
+    "endMs": 45900
+  },
+  {
+    "text": "tu",
+    "startMs": 45900,
+    "endMs": 46020
+  },
+  {
+    "text": "monitoreo.",
+    "startMs": 46020,
+    "endMs": 46620
+  },
+  {
+    "text": "Por",
+    "startMs": 46800,
+    "endMs": 46900
+  },
+  {
+    "text": "eso",
+    "startMs": 46900,
+    "endMs": 47100
+  },
+  {
+    "text": "construí",
+    "startMs": 47100,
+    "endMs": 47660
+  },
+  {
+    "text": "Sendrix",
+    "startMs": 47660,
+    "endMs": 48140
+  },
+  {
+    "text": "Conecta,",
+    "startMs": 48480,
+    "endMs": 48900
+  },
+  {
+    "text": "Resend",
+    "startMs": 49000,
+    "endMs": 49340
+  },
+  {
+    "text": "Postmark",
+    "startMs": 49700,
+    "endMs": 50020
+  },
+  {
+    "text": "Amazon",
+    "startMs": 50480,
+    "endMs": 50620
+  },
+  {
+    "text": "SES,",
+    "startMs": 50620,
+    "endMs": 51180
+  },
+  {
+    "text": "Mailgun",
+    "startMs": 51360,
+    "endMs": 51680
+  },
+  {
+    "text": "SendGrid",
+    "startMs": 51680,
+    "endMs": 52460
+  },
+  {
+    "text": "Brevo",
+    "startMs": 52900,
+    "endMs": 53260
+  },
+  {
+    "text": "o",
+    "startMs": 53260,
+    "endMs": 53500
+  },
+  {
+    "text": "SMP,",
+    "startMs": 53500,
+    "endMs": 53820
+  },
+  {
+    "text": "bajo",
+    "startMs": 54260,
+    "endMs": 54660
+  },
+  {
+    "text": "una",
+    "startMs": 54660,
+    "endMs": 54920
+  },
+  {
+    "text": "sola",
+    "startMs": 54920,
+    "endMs": 55160
+  },
+  {
+    "text": "API.",
+    "startMs": 55160,
+    "endMs": 55460
+  },
+  {
+    "text": "Si",
+    "startMs": 55800,
+    "endMs": 55920
+  },
+  {
+    "text": "el",
+    "startMs": 55920,
+    "endMs": 56040
+  },
+  {
+    "text": "primario",
+    "startMs": 56040,
+    "endMs": 56400
+  },
+  {
+    "text": "falla",
+    "startMs": 56400,
+    "endMs": 56820
+  },
+  {
+    "text": "o",
+    "startMs": 56820,
+    "endMs": 56940
+  },
+  {
+    "text": "supera",
+    "startMs": 56940,
+    "endMs": 57320
+  },
+  {
+    "text": "250",
+    "startMs": 57320,
+    "endMs": 58020
+  },
+  {
+    "text": "milisegundos",
+    "startMs": 58020,
+    "endMs": 59120
+  },
+  {
+    "text": "en",
+    "startMs": 59120,
+    "endMs": 59540
+  },
+  {
+    "text": "ruta",
+    "startMs": 59540,
+    "endMs": 59880
+  },
+  {
+    "text": "al",
+    "startMs": 59880,
+    "endMs": 60040
+  },
+  {
+    "text": "respaldo",
+    "startMs": 60040,
+    "endMs": 60440
+  },
+  {
+    "text": "en",
+    "startMs": 60440,
+    "endMs": 60620
+  },
+  {
+    "text": "130",
+    "startMs": 60620,
+    "endMs": 61140
+  },
+  {
+    "text": "y",
+    "startMs": 61140,
+    "endMs": 61620
+  },
+  {
+    "text": "8",
+    "startMs": 61620,
+    "endMs": 61820
+  },
+  {
+    "text": "milisegundos",
+    "startMs": 61820,
+    "endMs": 62520
+  },
+  {
+    "text": "sin",
+    "startMs": 62520,
+    "endMs": 62840
+  },
+  {
+    "text": "duplicar",
+    "startMs": 62840,
+    "endMs": 63380
+  },
+  {
+    "text": "correos.",
+    "startMs": 63380,
+    "endMs": 63880
+  },
+  {
+    "text": "Eso",
+    "startMs": 64099,
+    "endMs": 64280
+  },
+  {
+    "text": "sí,",
+    "startMs": 64280,
+    "endMs": 64480
+  },
+  {
+    "text": "si",
+    "startMs": 64739,
+    "endMs": 64900
+  },
+  {
+    "text": "estás",
+    "startMs": 64900,
+    "endMs": 65200
+  },
+  {
+    "text": "validando",
+    "startMs": 65200,
+    "endMs": 65740
+  },
+  {
+    "text": "una",
+    "startMs": 65740,
+    "endMs": 66020
+  },
+  {
+    "text": "landing",
+    "startMs": 66020,
+    "endMs": 66360
+  },
+  {
+    "text": "estática",
+    "startMs": 66360,
+    "endMs": 67020
+  },
+  {
+    "text": "sin",
+    "startMs": 67020,
+    "endMs": 67320
+  },
+  {
+    "text": "usuarios",
+    "startMs": 67320,
+    "endMs": 67700
+  },
+  {
+    "text": "activos,",
+    "startMs": 67700,
+    "endMs": 68520
+  },
+  {
+    "text": "un",
+    "startMs": 68700,
+    "endMs": 68820
+  },
+  {
+    "text": "solo",
+    "startMs": 68820,
+    "endMs": 69140
+  },
+  {
+    "text": "proveedor",
+    "startMs": 69140,
+    "endMs": 69820
+  },
+  {
+    "text": "te",
+    "startMs": 69820,
+    "endMs": 70060
+  },
+  {
+    "text": "basta",
+    "startMs": 70060,
+    "endMs": 70400
+  },
+  {
+    "text": "y",
+    "startMs": 70400,
+    "endMs": 70700
+  },
+  {
+    "text": "te",
+    "startMs": 70700,
+    "endMs": 70840
+  },
+  {
+    "text": "sobra.",
+    "startMs": 70840,
+    "endMs": 71140
+  },
+  {
+    "text": "Cuéntame",
+    "startMs": 71720,
+    "endMs": 72040
+  },
+  {
+    "text": "en",
+    "startMs": 72040,
+    "endMs": 72180
+  },
+  {
+    "text": "comentarios",
+    "startMs": 72180,
+    "endMs": 72620
+  },
+  {
+    "text": "qué",
+    "startMs": 72620,
+    "endMs": 73000
+  },
+  {
+    "text": "proveedor",
+    "startMs": 73000,
+    "endMs": 73520
+  },
+  {
+    "text": "usa",
+    "startMs": 73520,
+    "endMs": 73800
+  },
+  {
+    "text": "soy",
+    "startMs": 73800,
+    "endMs": 74080
+  },
+  {
+    "text": "en",
+    "startMs": 74080,
+    "endMs": 74200
+  },
+  {
+    "text": "producción",
+    "startMs": 74200,
+    "endMs": 74540
+  },
+  {
+    "text": "y",
+    "startMs": 74540,
+    "endMs": 75020
+  },
+  {
+    "text": "prueba",
+    "startMs": 75020,
+    "endMs": 75320
+  },
+  {
+    "text": "el",
+    "startMs": 75320,
+    "endMs": 75480
+  },
+  {
+    "text": "simulador",
+    "startMs": 75480,
+    "endMs": 75940
+  },
+  {
+    "text": "de",
+    "startMs": 75940,
+    "endMs": 76140
+  },
+  {
+    "text": "caídas",
+    "startMs": 76140,
+    "endMs": 76480
+  },
+  {
+    "text": "en",
+    "startMs": 76480,
+    "endMs": 76660
+  },
+  {
+    "text": "vivo",
+    "startMs": 76660,
+    "endMs": 76880
+  },
+  {
+    "text": "en",
+    "startMs": 76880,
+    "endMs": 77220
+  },
+  {
+    "text": "Sendrix",
+    "startMs": 77220,
+    "endMs": 77760
+  },
+  {
+    "text": ".alejandrocavesa",
+    "startMs": 77760,
+    "endMs": 79220
+  },
+  {
+    "text": ".de",
+    "startMs": 79220,
+    "endMs": 79740
+  }
+]

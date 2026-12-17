@@ -1,0 +1,887 @@
+[
+  {
+    "text": "Alguien",
+    "startMs": 0,
+    "endMs": 1140
+  },
+  {
+    "text": "podría",
+    "startMs": 1140,
+    "endMs": 1460
+  },
+  {
+    "text": "estar",
+    "startMs": 1460,
+    "endMs": 1800
+  },
+  {
+    "text": "guardando",
+    "startMs": 1800,
+    "endMs": 2320
+  },
+  {
+    "text": "todo",
+    "startMs": 2320,
+    "endMs": 2580
+  },
+  {
+    "text": "el",
+    "startMs": 2580,
+    "endMs": 2840
+  },
+  {
+    "text": "tráfico",
+    "startMs": 2840,
+    "endMs": 3440
+  },
+  {
+    "text": "de",
+    "startMs": 3440,
+    "endMs": 3520
+  },
+  {
+    "text": "tu",
+    "startMs": 3520,
+    "endMs": 3640
+  },
+  {
+    "text": "servidor",
+    "startMs": 3640,
+    "endMs": 4060
+  },
+  {
+    "text": "hoy",
+    "startMs": 4060,
+    "endMs": 4400
+  },
+  {
+    "text": "mismo,",
+    "startMs": 4400,
+    "endMs": 4780
+  },
+  {
+    "text": "esperando",
+    "startMs": 5160,
+    "endMs": 5520
+  },
+  {
+    "text": "a",
+    "startMs": 5520,
+    "endMs": 5740
+  },
+  {
+    "text": "tener",
+    "startMs": 5740,
+    "endMs": 6060
+  },
+  {
+    "text": "una",
+    "startMs": 6060,
+    "endMs": 6460
+  },
+  {
+    "text": "computadora",
+    "startMs": 6460,
+    "endMs": 6980
+  },
+  {
+    "text": "cuántica",
+    "startMs": 6980,
+    "endMs": 7600
+  },
+  {
+    "text": "para",
+    "startMs": 7600,
+    "endMs": 7880
+  },
+  {
+    "text": "descifrarlo",
+    "startMs": 7880,
+    "endMs": 8460
+  },
+  {
+    "text": "mañana.",
+    "startMs": 8460,
+    "endMs": 8760
+  },
+  {
+    "text": "Y",
+    "startMs": 9620,
+    "endMs": 9800
+  },
+  {
+    "text": "tres",
+    "startMs": 9800,
+    "endMs": 9980
+  },
+  {
+    "text": "noticias",
+    "startMs": 9980,
+    "endMs": 10460
+  },
+  {
+    "text": "de",
+    "startMs": 10460,
+    "endMs": 10700
+  },
+  {
+    "text": "esta",
+    "startMs": 10700,
+    "endMs": 10980
+  },
+  {
+    "text": "semana,",
+    "startMs": 10980,
+    "endMs": 11400
+  },
+  {
+    "text": "confirman",
+    "startMs": 11580,
+    "endMs": 12040
+  },
+  {
+    "text": "que",
+    "startMs": 12040,
+    "endMs": 12220
+  },
+  {
+    "text": "el",
+    "startMs": 12220,
+    "endMs": 12360
+  },
+  {
+    "text": "reloj",
+    "startMs": 12360,
+    "endMs": 12740
+  },
+  {
+    "text": "ya",
+    "startMs": 12740,
+    "endMs": 13380
+  },
+  {
+    "text": "empezó",
+    "startMs": 13380,
+    "endMs": 13680
+  },
+  {
+    "text": "a",
+    "startMs": 13680,
+    "endMs": 13760
+  },
+  {
+    "text": "correr.",
+    "startMs": 13760,
+    "endMs": 13940
+  },
+  {
+    "text": "Primero,",
+    "startMs": 14900,
+    "endMs": 15660
+  },
+  {
+    "text": "la",
+    "startMs": 16040,
+    "endMs": 16360
+  },
+  {
+    "text": "NSA",
+    "startMs": 16360,
+    "endMs": 17180
+  },
+  {
+    "text": "acaba",
+    "startMs": 17180,
+    "endMs": 17680
+  },
+  {
+    "text": "de",
+    "startMs": 17680,
+    "endMs": 17860
+  },
+  {
+    "text": "pedir",
+    "startMs": 17860,
+    "endMs": 18140
+  },
+  {
+    "text": "migrar",
+    "startMs": 18140,
+    "endMs": 18780
+  },
+  {
+    "text": "de",
+    "startMs": 18780,
+    "endMs": 19180
+  },
+  {
+    "text": "inmediato",
+    "startMs": 19180,
+    "endMs": 19820
+  },
+  {
+    "text": "a",
+    "startMs": 19820,
+    "endMs": 20360
+  },
+  {
+    "text": "criptografía",
+    "startMs": 20360,
+    "endMs": 21200
+  },
+  {
+    "text": "post",
+    "startMs": 21200,
+    "endMs": 21500
+  },
+  {
+    "text": "-cuántica.",
+    "startMs": 21500,
+    "endMs": 21980
+  },
+  {
+    "text": "Segundo,",
+    "startMs": 22740,
+    "endMs": 23340
+  },
+  {
+    "text": "OpenAI",
+    "startMs": 23680,
+    "endMs": 24180
+  },
+  {
+    "text": "y",
+    "startMs": 24180,
+    "endMs": 25260
+  },
+  {
+    "text": "Anthropic",
+    "startMs": 25260,
+    "endMs": 25900
+  },
+  {
+    "text": "y",
+    "startMs": 25900,
+    "endMs": 26460
+  },
+  {
+    "text": "otros",
+    "startMs": 26460,
+    "endMs": 26700
+  },
+  {
+    "text": "gigantes",
+    "startMs": 26700,
+    "endMs": 27080
+  },
+  {
+    "text": "de",
+    "startMs": 27080,
+    "endMs": 27300
+  },
+  {
+    "text": "la",
+    "startMs": 27300,
+    "endMs": 27420
+  },
+  {
+    "text": "industria",
+    "startMs": 27420,
+    "endMs": 27980
+  },
+  {
+    "text": "acaban",
+    "startMs": 28740,
+    "endMs": 29500
+  },
+  {
+    "text": "de",
+    "startMs": 29500,
+    "endMs": 29680
+  },
+  {
+    "text": "firmar",
+    "startMs": 29680,
+    "endMs": 30160
+  },
+  {
+    "text": "un",
+    "startMs": 30160,
+    "endMs": 30460
+  },
+  {
+    "text": "respaldo",
+    "startMs": 30460,
+    "endMs": 31020
+  },
+  {
+    "text": "oficial",
+    "startMs": 31020,
+    "endMs": 31560
+  },
+  {
+    "text": "a",
+    "startMs": 31560,
+    "endMs": 31820
+  },
+  {
+    "text": "esta",
+    "startMs": 31820,
+    "endMs": 32060
+  },
+  {
+    "text": "transición",
+    "startMs": 32060,
+    "endMs": 32580
+  },
+  {
+    "text": "y",
+    "startMs": 32580,
+    "endMs": 33740
+  },
+  {
+    "text": "lo",
+    "startMs": 33740,
+    "endMs": 33860
+  },
+  {
+    "text": "más",
+    "startMs": 33860,
+    "endMs": 34100
+  },
+  {
+    "text": "crítico",
+    "startMs": 34100,
+    "endMs": 34720
+  },
+  {
+    "text": "para",
+    "startMs": 34720,
+    "endMs": 35000
+  },
+  {
+    "text": "tu",
+    "startMs": 35000,
+    "endMs": 35240
+  },
+  {
+    "text": "infraestructura,",
+    "startMs": 35240,
+    "endMs": 35980
+  },
+  {
+    "text": "WireGuard",
+    "startMs": 36860,
+    "endMs": 37620
+  },
+  {
+    "text": "acaba",
+    "startMs": 37620,
+    "endMs": 38380
+  },
+  {
+    "text": "de",
+    "startMs": 38380,
+    "endMs": 38580
+  },
+  {
+    "text": "presentar",
+    "startMs": 38580,
+    "endMs": 39100
+  },
+  {
+    "text": "su",
+    "startMs": 39100,
+    "endMs": 39300
+  },
+  {
+    "text": "versión",
+    "startMs": 39300,
+    "endMs": 39660
+  },
+  {
+    "text": "post",
+    "startMs": 39660,
+    "endMs": 40000
+  },
+  {
+    "text": "-cuántica,",
+    "startMs": 40000,
+    "endMs": 40600
+  },
+  {
+    "text": "la",
+    "startMs": 40980,
+    "endMs": 41320
+  },
+  {
+    "text": "v2.",
+    "startMs": 41320,
+    "endMs": 42080
+  },
+  {
+    "text": "¿Por",
+    "startMs": 43040,
+    "endMs": 43320
+  },
+  {
+    "text": "qué",
+    "startMs": 43320,
+    "endMs": 43520
+  },
+  {
+    "text": "esto",
+    "startMs": 43520,
+    "endMs": 44020
+  },
+  {
+    "text": "te",
+    "startMs": 44020,
+    "endMs": 44180
+  },
+  {
+    "text": "afecta",
+    "startMs": 44180,
+    "endMs": 44620
+  },
+  {
+    "text": "hoy",
+    "startMs": 44620,
+    "endMs": 44880
+  },
+  {
+    "text": "y",
+    "startMs": 44880,
+    "endMs": 45080
+  },
+  {
+    "text": "no",
+    "startMs": 45080,
+    "endMs": 45280
+  },
+  {
+    "text": "en",
+    "startMs": 45280,
+    "endMs": 45460
+  },
+  {
+    "text": "10",
+    "startMs": 45460,
+    "endMs": 45600
+  },
+  {
+    "text": "años?",
+    "startMs": 45600,
+    "endMs": 45980
+  },
+  {
+    "text": "Porque",
+    "startMs": 46640,
+    "endMs": 46860
+  },
+  {
+    "text": "si",
+    "startMs": 46860,
+    "endMs": 47060
+  },
+  {
+    "text": "usas",
+    "startMs": 47060,
+    "endMs": 47360
+  },
+  {
+    "text": "Nginx,",
+    "startMs": 47360,
+    "endMs": 48040
+  },
+  {
+    "text": "Cloudflare,",
+    "startMs": 48440,
+    "endMs": 48820
+  },
+  {
+    "text": "OpenSSL",
+    "startMs": 49280,
+    "endMs": 50180
+  },
+  {
+    "text": "o",
+    "startMs": 50180,
+    "endMs": 50700
+  },
+  {
+    "text": "túneles",
+    "startMs": 50700,
+    "endMs": 51360
+  },
+  {
+    "text": "de",
+    "startMs": 51360,
+    "endMs": 51560
+  },
+  {
+    "text": "Kubernetes,",
+    "startMs": 51560,
+    "endMs": 52160
+  },
+  {
+    "text": "vas",
+    "startMs": 52640,
+    "endMs": 53160
+  },
+  {
+    "text": "a",
+    "startMs": 53160,
+    "endMs": 53280
+  },
+  {
+    "text": "tener",
+    "startMs": 53280,
+    "endMs": 53440
+  },
+  {
+    "text": "que",
+    "startMs": 53440,
+    "endMs": 53640
+  },
+  {
+    "text": "activar",
+    "startMs": 53640,
+    "endMs": 54060
+  },
+  {
+    "text": "intercambios",
+    "startMs": 54060,
+    "endMs": 54720
+  },
+  {
+    "text": "híbridos.",
+    "startMs": 54720,
+    "endMs": 55220
+  },
+  {
+    "text": "Y",
+    "startMs": 55940,
+    "endMs": 56200
+  },
+  {
+    "text": "el",
+    "startMs": 56200,
+    "endMs": 56300
+  },
+  {
+    "text": "problema",
+    "startMs": 56300,
+    "endMs": 56720
+  },
+  {
+    "text": "es",
+    "startMs": 56720,
+    "endMs": 57200
+  },
+  {
+    "text": "que",
+    "startMs": 57200,
+    "endMs": 57400
+  },
+  {
+    "text": "las",
+    "startMs": 57400,
+    "endMs": 57740
+  },
+  {
+    "text": "claves",
+    "startMs": 57740,
+    "endMs": 58260
+  },
+  {
+    "text": "post",
+    "startMs": 58260,
+    "endMs": 58680
+  },
+  {
+    "text": "-cuánticas",
+    "startMs": 58680,
+    "endMs": 59340
+  },
+  {
+    "text": "son",
+    "startMs": 59340,
+    "endMs": 60140
+  },
+  {
+    "text": "mucho",
+    "startMs": 60140,
+    "endMs": 60640
+  },
+  {
+    "text": "más",
+    "startMs": 60640,
+    "endMs": 60860
+  },
+  {
+    "text": "pesadas,",
+    "startMs": 60860,
+    "endMs": 61400
+  },
+  {
+    "text": "pueden",
+    "startMs": 62040,
+    "endMs": 62320
+  },
+  {
+    "text": "fragmentar",
+    "startMs": 62320,
+    "endMs": 63120
+  },
+  {
+    "text": "paquetes",
+    "startMs": 63120,
+    "endMs": 63700
+  },
+  {
+    "text": "en",
+    "startMs": 63700,
+    "endMs": 63880
+  },
+  {
+    "text": "tu",
+    "startMs": 63880,
+    "endMs": 64040
+  },
+  {
+    "text": "red",
+    "startMs": 64040,
+    "endMs": 64240
+  },
+  {
+    "text": "y",
+    "startMs": 64240,
+    "endMs": 64560
+  },
+  {
+    "text": "romper",
+    "startMs": 64560,
+    "endMs": 64920
+  },
+  {
+    "text": "clientes",
+    "startMs": 64920,
+    "endMs": 65500
+  },
+  {
+    "text": "viejos",
+    "startMs": 65500,
+    "endMs": 65920
+  },
+  {
+    "text": "si",
+    "startMs": 65920,
+    "endMs": 66120
+  },
+  {
+    "text": "no",
+    "startMs": 66120,
+    "endMs": 66240
+  },
+  {
+    "text": "lo",
+    "startMs": 66240,
+    "endMs": 66340
+  },
+  {
+    "text": "pruebas",
+    "startMs": 66340,
+    "endMs": 66680
+  },
+  {
+    "text": "antes.",
+    "startMs": 66680,
+    "endMs": 67240
+  },
+  {
+    "text": "Revisa",
+    "startMs": 68240,
+    "endMs": 68760
+  },
+  {
+    "text": "hoy",
+    "startMs": 68760,
+    "endMs": 69020
+  },
+  {
+    "text": "mismo",
+    "startMs": 69020,
+    "endMs": 69480
+  },
+  {
+    "text": "qué",
+    "startMs": 69480,
+    "endMs": 70300
+  },
+  {
+    "text": "versión",
+    "startMs": 70300,
+    "endMs": 70560
+  },
+  {
+    "text": "de",
+    "startMs": 70560,
+    "endMs": 70820
+  },
+  {
+    "text": "OpenSSL",
+    "startMs": 70820,
+    "endMs": 72120
+  },
+  {
+    "text": "tienes",
+    "startMs": 72120,
+    "endMs": 72460
+  },
+  {
+    "text": "o",
+    "startMs": 72460,
+    "endMs": 73320
+  },
+  {
+    "text": "qué",
+    "startMs": 73320,
+    "endMs": 73600
+  },
+  {
+    "text": "versión",
+    "startMs": 73600,
+    "endMs": 74020
+  },
+  {
+    "text": "de",
+    "startMs": 74020,
+    "endMs": 74320
+  },
+  {
+    "text": "TLS",
+    "startMs": 74320,
+    "endMs": 74880
+  },
+  {
+    "text": "tienes.",
+    "startMs": 74880,
+    "endMs": 75680
+  },
+  {
+    "text": "Tu",
+    "startMs": 76440,
+    "endMs": 77320
+  },
+  {
+    "text": "stack",
+    "startMs": 77320,
+    "endMs": 77820
+  },
+  {
+    "text": "ya",
+    "startMs": 77820,
+    "endMs": 78240
+  },
+  {
+    "text": "soporta",
+    "startMs": 78240,
+    "endMs": 78780
+  },
+  {
+    "text": "cifrado",
+    "startMs": 78780,
+    "endMs": 78960
+  },
+  {
+    "text": "híbrido",
+    "startMs": 79400,
+    "endMs": 79700
+  },
+  {
+    "text": "o",
+    "startMs": 79700,
+    "endMs": 79920
+  },
+  {
+    "text": "todavía",
+    "startMs": 79920,
+    "endMs": 80380
+  },
+  {
+    "text": "lo",
+    "startMs": 80380,
+    "endMs": 80720
+  },
+  {
+    "text": "tienes",
+    "startMs": 80720,
+    "endMs": 81060
+  },
+  {
+    "text": "en",
+    "startMs": 81060,
+    "endMs": 81240
+  },
+  {
+    "text": "la",
+    "startMs": 81240,
+    "endMs": 81340
+  },
+  {
+    "text": "lista",
+    "startMs": 81340,
+    "endMs": 81560
+  },
+  {
+    "text": "de",
+    "startMs": 81560,
+    "endMs": 81760
+  },
+  {
+    "text": "pendientes.",
+    "startMs": 81760,
+    "endMs": 82200
+  },
+  {
+    "text": "Si",
+    "startMs": 82940,
+    "endMs": 83100
+  },
+  {
+    "text": "es",
+    "startMs": 83100,
+    "endMs": 83180
+  },
+  {
+    "text": "así,",
+    "startMs": 83180,
+    "endMs": 83420
+  },
+  {
+    "text": "te",
+    "startMs": 83920,
+    "endMs": 84240
+  },
+  {
+    "text": "leo",
+    "startMs": 84240,
+    "endMs": 84480
+  },
+  {
+    "text": "en",
+    "startMs": 84480,
+    "endMs": 84600
+  },
+  {
+    "text": "los",
+    "startMs": 84600,
+    "endMs": 84660
+  },
+  {
+    "text": "comentarios.",
+    "startMs": 84660,
+    "endMs": 85100
+  }
+]

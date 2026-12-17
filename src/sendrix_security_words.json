@@ -1,0 +1,977 @@
+[
+  {
+    "text": "Como",
+    "startMs": 0,
+    "endMs": 380
+  },
+  {
+    "text": "en",
+    "startMs": 380,
+    "endMs": 580
+  },
+  {
+    "text": "rutas",
+    "startMs": 580,
+    "endMs": 920
+  },
+  {
+    "text": "tus",
+    "startMs": 920,
+    "endMs": 1120
+  },
+  {
+    "text": "correos",
+    "startMs": 1120,
+    "endMs": 1500
+  },
+  {
+    "text": "con",
+    "startMs": 1500,
+    "endMs": 1740
+  },
+  {
+    "text": "códigos",
+    "startMs": 1740,
+    "endMs": 2080
+  },
+  {
+    "text": "de",
+    "startMs": 2080,
+    "endMs": 2280
+  },
+  {
+    "text": "acceso",
+    "startMs": 2280,
+    "endMs": 2580
+  },
+  {
+    "text": "por",
+    "startMs": 2580,
+    "endMs": 2860
+  },
+  {
+    "text": "un",
+    "startMs": 2860,
+    "endMs": 3000
+  },
+  {
+    "text": "Geigo",
+    "startMs": 3000,
+    "endMs": 3240
+  },
+  {
+    "text": "Externo,",
+    "startMs": 3240,
+    "endMs": 3840
+  },
+  {
+    "text": "sin",
+    "startMs": 4200,
+    "endMs": 4440
+  },
+  {
+    "text": "exponer",
+    "startMs": 4440,
+    "endMs": 5020
+  },
+  {
+    "text": "los",
+    "startMs": 5020,
+    "endMs": 5300
+  },
+  {
+    "text": "datos",
+    "startMs": 5300,
+    "endMs": 5620
+  },
+  {
+    "text": "de",
+    "startMs": 5620,
+    "endMs": 5800
+  },
+  {
+    "text": "tus",
+    "startMs": 5800,
+    "endMs": 5940
+  },
+  {
+    "text": "usuarios",
+    "startMs": 5940,
+    "endMs": 6400
+  },
+  {
+    "text": "en",
+    "startMs": 6400,
+    "endMs": 6680
+  },
+  {
+    "text": "disco.",
+    "startMs": 6680,
+    "endMs": 6940
+  },
+  {
+    "text": "La",
+    "startMs": 7240,
+    "endMs": 7540
+  },
+  {
+    "text": "solución",
+    "startMs": 7540,
+    "endMs": 7940
+  },
+  {
+    "text": "obvia",
+    "startMs": 7940,
+    "endMs": 8300
+  },
+  {
+    "text": "cuando",
+    "startMs": 8300,
+    "endMs": 8560
+  },
+  {
+    "text": "montas",
+    "startMs": 8560,
+    "endMs": 8920
+  },
+  {
+    "text": "un",
+    "startMs": 8920,
+    "endMs": 9060
+  },
+  {
+    "text": "proxy",
+    "startMs": 9060,
+    "endMs": 9360
+  },
+  {
+    "text": "rápido",
+    "startMs": 9360,
+    "endMs": 9760
+  },
+  {
+    "text": "es",
+    "startMs": 9760,
+    "endMs": 10060
+  },
+  {
+    "text": "guardar",
+    "startMs": 10060,
+    "endMs": 10500
+  },
+  {
+    "text": "el",
+    "startMs": 10500,
+    "endMs": 10680
+  },
+  {
+    "text": "HTML",
+    "startMs": 10680,
+    "endMs": 11100
+  },
+  {
+    "text": "del",
+    "startMs": 11100,
+    "endMs": 11540
+  },
+  {
+    "text": "correo",
+    "startMs": 11540,
+    "endMs": 12080
+  },
+  {
+    "text": "y",
+    "startMs": 12080,
+    "endMs": 12240
+  },
+  {
+    "text": "las",
+    "startMs": 12240,
+    "endMs": 12360
+  },
+  {
+    "text": "credenciales",
+    "startMs": 12360,
+    "endMs": 13060
+  },
+  {
+    "text": "en",
+    "startMs": 13060,
+    "endMs": 13240
+  },
+  {
+    "text": "base",
+    "startMs": 13240,
+    "endMs": 13440
+  },
+  {
+    "text": "de",
+    "startMs": 13440,
+    "endMs": 13600
+  },
+  {
+    "text": "datos",
+    "startMs": 13600,
+    "endMs": 13800
+  },
+  {
+    "text": "para",
+    "startMs": 13800,
+    "endMs": 14020
+  },
+  {
+    "text": "depurar",
+    "startMs": 14020,
+    "endMs": 14320
+  },
+  {
+    "text": "más",
+    "startMs": 14320,
+    "endMs": 14580
+  },
+  {
+    "text": "fácil,",
+    "startMs": 14580,
+    "endMs": 15060
+  },
+  {
+    "text": "el",
+    "startMs": 15500,
+    "endMs": 15600
+  },
+  {
+    "text": "problema",
+    "startMs": 15600,
+    "endMs": 15880
+  },
+  {
+    "text": "es",
+    "startMs": 15880,
+    "endMs": 16239
+  },
+  {
+    "text": "que",
+    "startMs": 16239,
+    "endMs": 16360
+  },
+  {
+    "text": "por",
+    "startMs": 16360,
+    "endMs": 16540
+  },
+  {
+    "text": "ahí",
+    "startMs": 16540,
+    "endMs": 16680
+  },
+  {
+    "text": "pasan",
+    "startMs": 16680,
+    "endMs": 17280
+  },
+  {
+    "text": "tokens",
+    "startMs": 17280,
+    "endMs": 17800
+  },
+  {
+    "text": "de",
+    "startMs": 17800,
+    "endMs": 18320
+  },
+  {
+    "text": "recuperación",
+    "startMs": 18320,
+    "endMs": 18940
+  },
+  {
+    "text": "y",
+    "startMs": 18940,
+    "endMs": 19280
+  },
+  {
+    "text": "códigos",
+    "startMs": 19280,
+    "endMs": 19760
+  },
+  {
+    "text": "de",
+    "startMs": 19760,
+    "endMs": 19920
+  },
+  {
+    "text": "doble",
+    "startMs": 19920,
+    "endMs": 20200
+  },
+  {
+    "text": "factor.",
+    "startMs": 20200,
+    "endMs": 20580
+  },
+  {
+    "text": "Si",
+    "startMs": 21180,
+    "endMs": 21300
+  },
+  {
+    "text": "esa",
+    "startMs": 21300,
+    "endMs": 21500
+  },
+  {
+    "text": "base",
+    "startMs": 21500,
+    "endMs": 21680
+  },
+  {
+    "text": "de",
+    "startMs": 21680,
+    "endMs": 21860
+  },
+  {
+    "text": "datos",
+    "startMs": 21860,
+    "endMs": 22080
+  },
+  {
+    "text": "se",
+    "startMs": 22080,
+    "endMs": 22300
+  },
+  {
+    "text": "filtra",
+    "startMs": 22300,
+    "endMs": 22700
+  },
+  {
+    "text": "el",
+    "startMs": 22700,
+    "endMs": 22920
+  },
+  {
+    "text": "golpe",
+    "startMs": 22920,
+    "endMs": 23060
+  },
+  {
+    "text": "total.",
+    "startMs": 23060,
+    "endMs": 23580
+  },
+  {
+    "text": "En",
+    "startMs": 23960,
+    "endMs": 24060
+  },
+  {
+    "text": "Sendrix",
+    "startMs": 24060,
+    "endMs": 24460
+  },
+  {
+    "text": "blindamos",
+    "startMs": 24460,
+    "endMs": 25120
+  },
+  {
+    "text": "el",
+    "startMs": 25120,
+    "endMs": 25340
+  },
+  {
+    "text": "flujo",
+    "startMs": 25340,
+    "endMs": 25680
+  },
+  {
+    "text": "en",
+    "startMs": 25680,
+    "endMs": 25760
+  },
+  {
+    "text": "tres",
+    "startMs": 25760,
+    "endMs": 25960
+  },
+  {
+    "text": "capas.",
+    "startMs": 25960,
+    "endMs": 26300
+  },
+  {
+    "text": "Uno,",
+    "startMs": 26300,
+    "endMs": 26700
+  },
+  {
+    "text": "si",
+    "startMs": 26860,
+    "endMs": 26960
+  },
+  {
+    "text": "frado",
+    "startMs": 26960,
+    "endMs": 27280
+  },
+  {
+    "text": "AES",
+    "startMs": 27280,
+    "endMs": 27760
+  },
+  {
+    "text": "-256",
+    "startMs": 27760,
+    "endMs": 28840
+  },
+  {
+    "text": "-GCM",
+    "startMs": 28840,
+    "endMs": 29460
+  },
+  {
+    "text": "para",
+    "startMs": 29460,
+    "endMs": 29760
+  },
+  {
+    "text": "todas",
+    "startMs": 29760,
+    "endMs": 30080
+  },
+  {
+    "text": "las",
+    "startMs": 30080,
+    "endMs": 30360
+  },
+  {
+    "text": "apiquís",
+    "startMs": 30360,
+    "endMs": 30860
+  },
+  {
+    "text": "de",
+    "startMs": 30860,
+    "endMs": 30980
+  },
+  {
+    "text": "tus",
+    "startMs": 30980,
+    "endMs": 31140
+  },
+  {
+    "text": "proveedores",
+    "startMs": 31140,
+    "endMs": 31680
+  },
+  {
+    "text": "con",
+    "startMs": 31680,
+    "endMs": 31980
+  },
+  {
+    "text": "rotación",
+    "startMs": 31980,
+    "endMs": 32460
+  },
+  {
+    "text": "periódica",
+    "startMs": 32460,
+    "endMs": 33040
+  },
+  {
+    "text": "en",
+    "startMs": 33040,
+    "endMs": 33180
+  },
+  {
+    "text": "camés",
+    "startMs": 33180,
+    "endMs": 33540
+  },
+  {
+    "text": "aislado,",
+    "startMs": 33540,
+    "endMs": 34080
+  },
+  {
+    "text": "dos",
+    "startMs": 34460,
+    "endMs": 34680
+  },
+  {
+    "text": "webhooks",
+    "startMs": 34680,
+    "endMs": 35460
+  },
+  {
+    "text": "firmados",
+    "startMs": 35460,
+    "endMs": 35920
+  },
+  {
+    "text": "cryptográficamente",
+    "startMs": 35920,
+    "endMs": 37060
+  },
+  {
+    "text": "con",
+    "startMs": 37060,
+    "endMs": 37420
+  },
+  {
+    "text": "HHMA",
+    "startMs": 37420,
+    "endMs": 37880
+  },
+  {
+    "text": "para",
+    "startMs": 37880,
+    "endMs": 38240
+  },
+  {
+    "text": "verificar",
+    "startMs": 38240,
+    "endMs": 38800
+  },
+  {
+    "text": "cada",
+    "startMs": 38800,
+    "endMs": 39180
+  },
+  {
+    "text": "entrega",
+    "startMs": 39180,
+    "endMs": 39700
+  },
+  {
+    "text": "o",
+    "startMs": 39700,
+    "endMs": 39860
+  },
+  {
+    "text": "rebote",
+    "startMs": 39860,
+    "endMs": 40260
+  },
+  {
+    "text": "y",
+    "startMs": 40260,
+    "endMs": 40780
+  },
+  {
+    "text": "evitar",
+    "startMs": 40780,
+    "endMs": 41080
+  },
+  {
+    "text": "spoofing",
+    "startMs": 41080,
+    "endMs": 41680
+  },
+  {
+    "text": "tres",
+    "startMs": 41680,
+    "endMs": 42060
+  },
+  {
+    "text": "payloads",
+    "startMs": 42060,
+    "endMs": 42940
+  },
+  {
+    "text": "con",
+    "startMs": 42940,
+    "endMs": 43100
+  },
+  {
+    "text": "Zero",
+    "startMs": 43100,
+    "endMs": 43360
+  },
+  {
+    "text": "-Logs.",
+    "startMs": 43360,
+    "endMs": 43720
+  },
+  {
+    "text": "El",
+    "startMs": 43820,
+    "endMs": 43900
+  },
+  {
+    "text": "contenido",
+    "startMs": 43900,
+    "endMs": 44220
+  },
+  {
+    "text": "HTML",
+    "startMs": 44220,
+    "endMs": 44840
+  },
+  {
+    "text": "se",
+    "startMs": 44840,
+    "endMs": 45280
+  },
+  {
+    "text": "procesa",
+    "startMs": 45280,
+    "endMs": 45760
+  },
+  {
+    "text": "en",
+    "startMs": 45760,
+    "endMs": 45880
+  },
+  {
+    "text": "memoria",
+    "startMs": 45880,
+    "endMs": 46200
+  },
+  {
+    "text": "RAM",
+    "startMs": 46200,
+    "endMs": 46460
+  },
+  {
+    "text": "volátil",
+    "startMs": 46460,
+    "endMs": 46940
+  },
+  {
+    "text": "y",
+    "startMs": 46940,
+    "endMs": 47220
+  },
+  {
+    "text": "se",
+    "startMs": 47220,
+    "endMs": 47360
+  },
+  {
+    "text": "descarta",
+    "startMs": 47360,
+    "endMs": 47740
+  },
+  {
+    "text": "al",
+    "startMs": 47740,
+    "endMs": 48040
+  },
+  {
+    "text": "confirmarla",
+    "startMs": 48040,
+    "endMs": 48560
+  },
+  {
+    "text": "entrega.",
+    "startMs": 48560,
+    "endMs": 49200
+  },
+  {
+    "text": "Así",
+    "startMs": 49460,
+    "endMs": 49640
+  },
+  {
+    "text": "tienes",
+    "startMs": 49640,
+    "endMs": 50020
+  },
+  {
+    "text": "trazabilidad",
+    "startMs": 50020,
+    "endMs": 50980
+  },
+  {
+    "text": "de",
+    "startMs": 50980,
+    "endMs": 51420
+  },
+  {
+    "text": "estados",
+    "startMs": 51420,
+    "endMs": 51900
+  },
+  {
+    "text": "y",
+    "startMs": 51900,
+    "endMs": 52100
+  },
+  {
+    "text": "latencias",
+    "startMs": 52100,
+    "endMs": 52620
+  },
+  {
+    "text": "sin",
+    "startMs": 52620,
+    "endMs": 53000
+  },
+  {
+    "text": "dejar",
+    "startMs": 53000,
+    "endMs": 53280
+  },
+  {
+    "text": "el",
+    "startMs": 53280,
+    "endMs": 53460
+  },
+  {
+    "text": "contenido",
+    "startMs": 53460,
+    "endMs": 53860
+  },
+  {
+    "text": "privado",
+    "startMs": 53860,
+    "endMs": 54340
+  },
+  {
+    "text": "de",
+    "startMs": 54340,
+    "endMs": 54560
+  },
+  {
+    "text": "tus",
+    "startMs": 54560,
+    "endMs": 54720
+  },
+  {
+    "text": "usuarios",
+    "startMs": 54720,
+    "endMs": 55160
+  },
+  {
+    "text": "en",
+    "startMs": 55160,
+    "endMs": 55360
+  },
+  {
+    "text": "disco.",
+    "startMs": 55360,
+    "endMs": 55640
+  },
+  {
+    "text": "Eso",
+    "startMs": 55640,
+    "endMs": 56060
+  },
+  {
+    "text": "sí,",
+    "startMs": 56060,
+    "endMs": 56280
+  },
+  {
+    "text": "si",
+    "startMs": 56520,
+    "endMs": 56620
+  },
+  {
+    "text": "tu",
+    "startMs": 56620,
+    "endMs": 56760
+  },
+  {
+    "text": "industria",
+    "startMs": 56760,
+    "endMs": 57180
+  },
+  {
+    "text": "exige",
+    "startMs": 57180,
+    "endMs": 57560
+  },
+  {
+    "text": "cumplimiento",
+    "startMs": 57560,
+    "endMs": 58240
+  },
+  {
+    "text": "on",
+    "startMs": 58240,
+    "endMs": 58640
+  },
+  {
+    "text": "-premise",
+    "startMs": 58640,
+    "endMs": 59140
+  },
+  {
+    "text": "sin",
+    "startMs": 59140,
+    "endMs": 59480
+  },
+  {
+    "text": "salida",
+    "startMs": 59480,
+    "endMs": 59980
+  },
+  {
+    "text": "a",
+    "startMs": 59980,
+    "endMs": 60220
+  },
+  {
+    "text": "cloud",
+    "startMs": 60220,
+    "endMs": 60440
+  },
+  {
+    "text": "gestionado,",
+    "startMs": 60440,
+    "endMs": 61100
+  },
+  {
+    "text": "un",
+    "startMs": 61300,
+    "endMs": 61420
+  },
+  {
+    "text": "gawayzaz",
+    "startMs": 61420,
+    "endMs": 62120
+  },
+  {
+    "text": "externo",
+    "startMs": 62120,
+    "endMs": 62740
+  },
+  {
+    "text": "no",
+    "startMs": 62740,
+    "endMs": 63040
+  },
+  {
+    "text": "es",
+    "startMs": 63040,
+    "endMs": 63200
+  },
+  {
+    "text": "tu",
+    "startMs": 63200,
+    "endMs": 63280
+  },
+  {
+    "text": "camino.",
+    "startMs": 63280,
+    "endMs": 63640
+  },
+  {
+    "text": "Comenta",
+    "startMs": 64200,
+    "endMs": 64640
+  },
+  {
+    "text": "que",
+    "startMs": 64640,
+    "endMs": 64900
+  },
+  {
+    "text": "es",
+    "startMs": 64900,
+    "endMs": 65040
+  },
+  {
+    "text": "lo",
+    "startMs": 65040,
+    "endMs": 65160
+  },
+  {
+    "text": "primero",
+    "startMs": 65160,
+    "endMs": 65459
+  },
+  {
+    "text": "que",
+    "startMs": 65459,
+    "endMs": 65760
+  },
+  {
+    "text": "auditas",
+    "startMs": 65760,
+    "endMs": 66200
+  },
+  {
+    "text": "antes",
+    "startMs": 66200,
+    "endMs": 66620
+  },
+  {
+    "text": "de",
+    "startMs": 66620,
+    "endMs": 66760
+  },
+  {
+    "text": "conectar",
+    "startMs": 66760,
+    "endMs": 67200
+  },
+  {
+    "text": "una",
+    "startMs": 67200,
+    "endMs": 67440
+  },
+  {
+    "text": "API",
+    "startMs": 67440,
+    "endMs": 67700
+  },
+  {
+    "text": "externa",
+    "startMs": 67700,
+    "endMs": 68280
+  },
+  {
+    "text": "y",
+    "startMs": 68280,
+    "endMs": 68540
+  },
+  {
+    "text": "revisa",
+    "startMs": 68540,
+    "endMs": 68940
+  },
+  {
+    "text": "la",
+    "startMs": 68940,
+    "endMs": 69080
+  },
+  {
+    "text": "arquitectura",
+    "startMs": 69080,
+    "endMs": 69720
+  },
+  {
+    "text": "de",
+    "startMs": 69720,
+    "endMs": 69900
+  },
+  {
+    "text": "seguridad",
+    "startMs": 69900,
+    "endMs": 70240
+  },
+  {
+    "text": "en",
+    "startMs": 70240,
+    "endMs": 70660
+  },
+  {
+    "text": "Sendrix",
+    "startMs": 70660,
+    "endMs": 71180
+  },
+  {
+    "text": ".alejandrocavesa",
+    "startMs": 71180,
+    "endMs": 72800
+  },
+  {
+    "text": ".def.",
+    "startMs": 72800,
+    "endMs": 73480
+  }
+]

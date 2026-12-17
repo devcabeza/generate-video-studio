@@ -1,0 +1,397 @@
+[
+  {
+    "text": "llevo",
+    "startMs": 0,
+    "endMs": 540
+  },
+  {
+    "text": "más",
+    "startMs": 540,
+    "endMs": 800
+  },
+  {
+    "text": "de",
+    "startMs": 800,
+    "endMs": 900
+  },
+  {
+    "text": "siete",
+    "startMs": 900,
+    "endMs": 1080
+  },
+  {
+    "text": "años",
+    "startMs": 1080,
+    "endMs": 1360
+  },
+  {
+    "text": "programando",
+    "startMs": 1360,
+    "endMs": 2080
+  },
+  {
+    "text": "y",
+    "startMs": 2080,
+    "endMs": 2280
+  },
+  {
+    "text": "diseñando",
+    "startMs": 2280,
+    "endMs": 2760
+  },
+  {
+    "text": "sistemas",
+    "startMs": 2760,
+    "endMs": 3160
+  },
+  {
+    "text": "para",
+    "startMs": 3160,
+    "endMs": 3500
+  },
+  {
+    "text": "terceros,",
+    "startMs": 3500,
+    "endMs": 4160
+  },
+  {
+    "text": "pero",
+    "startMs": 4360,
+    "endMs": 4460
+  },
+  {
+    "text": "hoy",
+    "startMs": 4460,
+    "endMs": 4720
+  },
+  {
+    "text": "tomé",
+    "startMs": 4720,
+    "endMs": 4940
+  },
+  {
+    "text": "una",
+    "startMs": 4940,
+    "endMs": 5160
+  },
+  {
+    "text": "decisión.",
+    "startMs": 5160,
+    "endMs": 5640
+  },
+  {
+    "text": "Soy",
+    "startMs": 5880,
+    "endMs": 6040
+  },
+  {
+    "text": "Alejandro",
+    "startMs": 6040,
+    "endMs": 6560
+  },
+  {
+    "text": "Cabeza,",
+    "startMs": 6560,
+    "endMs": 7300
+  },
+  {
+    "text": "arquitecto",
+    "startMs": 7440,
+    "endMs": 7780
+  },
+  {
+    "text": "de",
+    "startMs": 7780,
+    "endMs": 7980
+  },
+  {
+    "text": "software,",
+    "startMs": 7980,
+    "endMs": 8320
+  },
+  {
+    "text": "el",
+    "startMs": 8780,
+    "endMs": 8820
+  },
+  {
+    "text": "liderado",
+    "startMs": 8820,
+    "endMs": 9200
+  },
+  {
+    "text": "desde",
+    "startMs": 9200,
+    "endMs": 9460
+  },
+  {
+    "text": "plataformas",
+    "startMs": 9460,
+    "endMs": 10100
+  },
+  {
+    "text": "de",
+    "startMs": 10100,
+    "endMs": 10260
+  },
+  {
+    "text": "RP",
+    "startMs": 10260,
+    "endMs": 10600
+  },
+  {
+    "text": "hasta",
+    "startMs": 10600,
+    "endMs": 11020
+  },
+  {
+    "text": "arquitecturas",
+    "startMs": 11020,
+    "endMs": 11660
+  },
+  {
+    "text": "en",
+    "startMs": 11660,
+    "endMs": 11860
+  },
+  {
+    "text": "la",
+    "startMs": 11860,
+    "endMs": 11940
+  },
+  {
+    "text": "nueva",
+    "startMs": 11940,
+    "endMs": 12160
+  },
+  {
+    "text": "alta",
+    "startMs": 12160,
+    "endMs": 12480
+  },
+  {
+    "text": "concurrencia.",
+    "startMs": 12480,
+    "endMs": 13080
+  },
+  {
+    "text": "A",
+    "startMs": 13400,
+    "endMs": 13540
+  },
+  {
+    "text": "partir",
+    "startMs": 13540,
+    "endMs": 13700
+  },
+  {
+    "text": "de",
+    "startMs": 13700,
+    "endMs": 13880
+  },
+  {
+    "text": "hoy",
+    "startMs": 13880,
+    "endMs": 14100
+  },
+  {
+    "text": "comienzo",
+    "startMs": 14100,
+    "endMs": 14500
+  },
+  {
+    "text": "a",
+    "startMs": 14500,
+    "endMs": 14580
+  },
+  {
+    "text": "crear",
+    "startMs": 14580,
+    "endMs": 14800
+  },
+  {
+    "text": "mis",
+    "startMs": 14800,
+    "endMs": 15020
+  },
+  {
+    "text": "propios",
+    "startMs": 15020,
+    "endMs": 15300
+  },
+  {
+    "text": "productos",
+    "startMs": 15300,
+    "endMs": 15740
+  },
+  {
+    "text": "digitales",
+    "startMs": 15740,
+    "endMs": 16560
+  },
+  {
+    "text": "y",
+    "startMs": 16560,
+    "endMs": 16740
+  },
+  {
+    "text": "documentar",
+    "startMs": 16740,
+    "endMs": 17480
+  },
+  {
+    "text": "todo",
+    "startMs": 17480,
+    "endMs": 17740
+  },
+  {
+    "text": "el",
+    "startMs": 17740,
+    "endMs": 17820
+  },
+  {
+    "text": "proceso",
+    "startMs": 17820,
+    "endMs": 18060
+  },
+  {
+    "text": "en",
+    "startMs": 18060,
+    "endMs": 18320
+  },
+  {
+    "text": "público",
+    "startMs": 18320,
+    "endMs": 18780
+  },
+  {
+    "text": "con",
+    "startMs": 18780,
+    "endMs": 19300
+  },
+  {
+    "text": "código",
+    "startMs": 19300,
+    "endMs": 19560
+  },
+  {
+    "text": "real",
+    "startMs": 19560,
+    "endMs": 19920
+  },
+  {
+    "text": "y",
+    "startMs": 19920,
+    "endMs": 20100
+  },
+  {
+    "text": "sin",
+    "startMs": 20100,
+    "endMs": 20280
+  },
+  {
+    "text": "filtros.",
+    "startMs": 20280,
+    "endMs": 20740
+  },
+  {
+    "text": "Si",
+    "startMs": 21000,
+    "endMs": 21200
+  },
+  {
+    "text": "quieres",
+    "startMs": 21200,
+    "endMs": 21380
+  },
+  {
+    "text": "aprender",
+    "startMs": 21380,
+    "endMs": 21740
+  },
+  {
+    "text": "a",
+    "startMs": 21740,
+    "endMs": 22240
+  },
+  {
+    "text": "crear",
+    "startMs": 22240,
+    "endMs": 22240
+  },
+  {
+    "text": "software",
+    "startMs": 22240,
+    "endMs": 22640
+  },
+  {
+    "text": "con",
+    "startMs": 22640,
+    "endMs": 23000
+  },
+  {
+    "text": "fundamentos",
+    "startMs": 23000,
+    "endMs": 23720
+  },
+  {
+    "text": "sólidos",
+    "startMs": 23720,
+    "endMs": 24180
+  },
+  {
+    "text": "o",
+    "startMs": 24180,
+    "endMs": 24400
+  },
+  {
+    "text": "buscar",
+    "startMs": 24400,
+    "endMs": 24680
+  },
+  {
+    "text": "lanzar",
+    "startMs": 24680,
+    "endMs": 25080
+  },
+  {
+    "text": "tus",
+    "startMs": 25080,
+    "endMs": 25300
+  },
+  {
+    "text": "propias",
+    "startMs": 25300,
+    "endMs": 25600
+  },
+  {
+    "text": "aplicaciones,",
+    "startMs": 25600,
+    "endMs": 26400
+  },
+  {
+    "text": "sigue,",
+    "startMs": 26400,
+    "endMs": 26920
+  },
+  {
+    "text": "la",
+    "startMs": 27240,
+    "endMs": 27420
+  },
+  {
+    "text": "aventura",
+    "startMs": 27420,
+    "endMs": 27840
+  },
+  {
+    "text": "comienza",
+    "startMs": 27840,
+    "endMs": 28260
+  },
+  {
+    "text": "hoy.",
+    "startMs": 28260,
+    "endMs": 28480
+  }
+]

@@ -1,0 +1,772 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 380
+  },
+  {
+    "text": "construyes",
+    "startMs": 380,
+    "endMs": 900
+  },
+  {
+    "text": "pipelines",
+    "startMs": 900,
+    "endMs": 1340
+  },
+  {
+    "text": "gigantes",
+    "startMs": 1340,
+    "endMs": 1960
+  },
+  {
+    "text": "para",
+    "startMs": 1960,
+    "endMs": 2240
+  },
+  {
+    "text": "compensar",
+    "startMs": 2240,
+    "endMs": 2920
+  },
+  {
+    "text": "errores",
+    "startMs": 2920,
+    "endMs": 3460
+  },
+  {
+    "text": "de",
+    "startMs": 3460,
+    "endMs": 3580
+  },
+  {
+    "text": "la",
+    "startMs": 3580,
+    "endMs": 3720
+  },
+  {
+    "text": "IA,",
+    "startMs": 3720,
+    "endMs": 4400
+  },
+  {
+    "text": "los",
+    "startMs": 4640,
+    "endMs": 4680
+  },
+  {
+    "text": "modelos",
+    "startMs": 4680,
+    "endMs": 5060
+  },
+  {
+    "text": "actuales",
+    "startMs": 5060,
+    "endMs": 5560
+  },
+  {
+    "text": "acaban",
+    "startMs": 5560,
+    "endMs": 5960
+  },
+  {
+    "text": "de",
+    "startMs": 5960,
+    "endMs": 6060
+  },
+  {
+    "text": "volver",
+    "startMs": 6060,
+    "endMs": 6360
+  },
+  {
+    "text": "obsoleta",
+    "startMs": 6360,
+    "endMs": 7000
+  },
+  {
+    "text": "tu",
+    "startMs": 7000,
+    "endMs": 7400
+  },
+  {
+    "text": "arquitectura.",
+    "startMs": 7400,
+    "endMs": 8160
+  },
+  {
+    "text": "Hasta",
+    "startMs": 8380,
+    "endMs": 8600
+  },
+  {
+    "text": "ahora",
+    "startMs": 8600,
+    "endMs": 8920
+  },
+  {
+    "text": "llevar",
+    "startMs": 8920,
+    "endMs": 9300
+  },
+  {
+    "text": "a",
+    "startMs": 9300,
+    "endMs": 9460
+  },
+  {
+    "text": "gente",
+    "startMs": 9460,
+    "endMs": 9700
+  },
+  {
+    "text": "a",
+    "startMs": 9700,
+    "endMs": 9900
+  },
+  {
+    "text": "producción",
+    "startMs": 9900,
+    "endMs": 10280
+  },
+  {
+    "text": "exigía",
+    "startMs": 10280,
+    "endMs": 11040
+  },
+  {
+    "text": "cadenas",
+    "startMs": 11040,
+    "endMs": 11520
+  },
+  {
+    "text": "rígidas",
+    "startMs": 11520,
+    "endMs": 12140
+  },
+  {
+    "text": "y",
+    "startMs": 12140,
+    "endMs": 12420
+  },
+  {
+    "text": "cientos",
+    "startMs": 12420,
+    "endMs": 12700
+  },
+  {
+    "text": "de",
+    "startMs": 12700,
+    "endMs": 12880
+  },
+  {
+    "text": "miles",
+    "startMs": 12880,
+    "endMs": 13080
+  },
+  {
+    "text": "de",
+    "startMs": 13080,
+    "endMs": 13260
+  },
+  {
+    "text": "líneas",
+    "startMs": 13260,
+    "endMs": 13700
+  },
+  {
+    "text": "solo",
+    "startMs": 13700,
+    "endMs": 13980
+  },
+  {
+    "text": "para",
+    "startMs": 13980,
+    "endMs": 14400
+  },
+  {
+    "text": "frenar",
+    "startMs": 14400,
+    "endMs": 14980
+  },
+  {
+    "text": "alucinaciones.",
+    "startMs": 14980,
+    "endMs": 15960
+  },
+  {
+    "text": "Un",
+    "startMs": 16200,
+    "endMs": 16320
+  },
+  {
+    "text": "caso",
+    "startMs": 16320,
+    "endMs": 16560
+  },
+  {
+    "text": "publicado",
+    "startMs": 16560,
+    "endMs": 17160
+  },
+  {
+    "text": "hoy",
+    "startMs": 17160,
+    "endMs": 17420
+  },
+  {
+    "text": "en",
+    "startMs": 17420,
+    "endMs": 17600
+  },
+  {
+    "text": "Hacker",
+    "startMs": 17600,
+    "endMs": 17880
+  },
+  {
+    "text": "News,",
+    "startMs": 17880,
+    "endMs": 18200
+  },
+  {
+    "text": "tras",
+    "startMs": 18640,
+    "endMs": 18780
+  },
+  {
+    "text": "mil",
+    "startMs": 18780,
+    "endMs": 19000
+  },
+  {
+    "text": "sesiones",
+    "startMs": 19000,
+    "endMs": 19460
+  },
+  {
+    "text": "con",
+    "startMs": 19460,
+    "endMs": 19740
+  },
+  {
+    "text": "agentes,",
+    "startMs": 19740,
+    "endMs": 20240
+  },
+  {
+    "text": "deja",
+    "startMs": 20560,
+    "endMs": 20740
+  },
+  {
+    "text": "tres",
+    "startMs": 20740,
+    "endMs": 21040
+  },
+  {
+    "text": "claves",
+    "startMs": 21040,
+    "endMs": 21340
+  },
+  {
+    "text": "uno.",
+    "startMs": 21340,
+    "endMs": 21700
+  },
+  {
+    "text": "Fronteras",
+    "startMs": 21960,
+    "endMs": 22380
+  },
+  {
+    "text": "claras,",
+    "startMs": 22380,
+    "endMs": 22920
+  },
+  {
+    "text": "el",
+    "startMs": 23360,
+    "endMs": 23480
+  },
+  {
+    "text": "modelo",
+    "startMs": 23480,
+    "endMs": 23740
+  },
+  {
+    "text": "formula",
+    "startMs": 23740,
+    "endMs": 24180
+  },
+  {
+    "text": "de",
+    "startMs": 24180,
+    "endMs": 24360
+  },
+  {
+    "text": "ecuaciones,",
+    "startMs": 24360,
+    "endMs": 24780
+  },
+  {
+    "text": "pero",
+    "startMs": 24780,
+    "endMs": 25140
+  },
+  {
+    "text": "un",
+    "startMs": 25140,
+    "endMs": 25320
+  },
+  {
+    "text": "solver",
+    "startMs": 25320,
+    "endMs": 25980
+  },
+  {
+    "text": "determinista",
+    "startMs": 25980,
+    "endMs": 26680
+  },
+  {
+    "text": "ejecuta",
+    "startMs": 26680,
+    "endMs": 27140
+  },
+  {
+    "text": "el",
+    "startMs": 27140,
+    "endMs": 27260
+  },
+  {
+    "text": "cálculo",
+    "startMs": 27260,
+    "endMs": 27540
+  },
+  {
+    "text": "exacto.",
+    "startMs": 27540,
+    "endMs": 28040
+  },
+  {
+    "text": "Dos,",
+    "startMs": 28040,
+    "endMs": 28380
+  },
+  {
+    "text": "modelos",
+    "startMs": 28820,
+    "endMs": 29360
+  },
+  {
+    "text": "fronteras",
+    "startMs": 29360,
+    "endMs": 29860
+  },
+  {
+    "text": "redujeron",
+    "startMs": 29860,
+    "endMs": 30460
+  },
+  {
+    "text": "un",
+    "startMs": 30460,
+    "endMs": 30800
+  },
+  {
+    "text": "pipeline",
+    "startMs": 30800,
+    "endMs": 31000
+  },
+  {
+    "text": "de",
+    "startMs": 31000,
+    "endMs": 31280
+  },
+  {
+    "text": "80",
+    "startMs": 31280,
+    "endMs": 31520
+  },
+  {
+    "text": "y",
+    "startMs": 31520,
+    "endMs": 31900
+  },
+  {
+    "text": "nueve",
+    "startMs": 31900,
+    "endMs": 32119
+  },
+  {
+    "text": "pasos",
+    "startMs": 32119,
+    "endMs": 32460
+  },
+  {
+    "text": "a",
+    "startMs": 32460,
+    "endMs": 32600
+  },
+  {
+    "text": "15,",
+    "startMs": 32600,
+    "endMs": 32940
+  },
+  {
+    "text": "borrando",
+    "startMs": 33460,
+    "endMs": 33700
+  },
+  {
+    "text": "100",
+    "startMs": 33700,
+    "endMs": 34000
+  },
+  {
+    "text": "mil",
+    "startMs": 34000,
+    "endMs": 34320
+  },
+  {
+    "text": "líneas.",
+    "startMs": 34320,
+    "endMs": 34860
+  },
+  {
+    "text": "Tres,",
+    "startMs": 35300,
+    "endMs": 35560
+  },
+  {
+    "text": "frenarla",
+    "startMs": 35880,
+    "endMs": 36200
+  },
+  {
+    "text": "de",
+    "startMs": 36200,
+    "endMs": 36360
+  },
+  {
+    "text": "heriva,",
+    "startMs": 36360,
+    "endMs": 36620
+  },
+  {
+    "text": "exigió",
+    "startMs": 36840,
+    "endMs": 37260
+  },
+  {
+    "text": "tests",
+    "startMs": 37260,
+    "endMs": 37560
+  },
+  {
+    "text": "equivalentes",
+    "startMs": 37560,
+    "endMs": 38420
+  },
+  {
+    "text": "al",
+    "startMs": 38420,
+    "endMs": 38720
+  },
+  {
+    "text": "75",
+    "startMs": 38720,
+    "endMs": 39160
+  },
+  {
+    "text": "%",
+    "startMs": 39160,
+    "endMs": 39920
+  },
+  {
+    "text": "del",
+    "startMs": 39920,
+    "endMs": 40280
+  },
+  {
+    "text": "código.",
+    "startMs": 40280,
+    "endMs": 40540
+  },
+  {
+    "text": "Un",
+    "startMs": 40820,
+    "endMs": 40920
+  },
+  {
+    "text": "cloud",
+    "startMs": 40920,
+    "endMs": 41180
+  },
+  {
+    "text": "code",
+    "startMs": 41180,
+    "endMs": 41620
+  },
+  {
+    "text": "o",
+    "startMs": 41620,
+    "endMs": 41820
+  },
+  {
+    "text": "Cursor",
+    "startMs": 41820,
+    "endMs": 42620
+  },
+  {
+    "text": "sobre",
+    "startMs": 42620,
+    "endMs": 42880
+  },
+  {
+    "text": "PostgreSQL",
+    "startMs": 42880,
+    "endMs": 43640
+  },
+  {
+    "text": "deja",
+    "startMs": 43640,
+    "endMs": 44300
+  },
+  {
+    "text": "que",
+    "startMs": 44300,
+    "endMs": 44540
+  },
+  {
+    "text": "la",
+    "startMs": 44540,
+    "endMs": 44700
+  },
+  {
+    "text": "gente",
+    "startMs": 44700,
+    "endMs": 44960
+  },
+  {
+    "text": "razone,",
+    "startMs": 44960,
+    "endMs": 45540
+  },
+  {
+    "text": "pero",
+    "startMs": 45900,
+    "endMs": 46060
+  },
+  {
+    "text": "blinda",
+    "startMs": 46060,
+    "endMs": 46460
+  },
+  {
+    "text": "las",
+    "startMs": 46460,
+    "endMs": 46580
+  },
+  {
+    "text": "reglas",
+    "startMs": 46580,
+    "endMs": 46940
+  },
+  {
+    "text": "en",
+    "startMs": 46940,
+    "endMs": 47100
+  },
+  {
+    "text": "código",
+    "startMs": 47100,
+    "endMs": 47380
+  },
+  {
+    "text": "de",
+    "startMs": 47380,
+    "endMs": 47620
+  },
+  {
+    "text": "determinista.",
+    "startMs": 47620,
+    "endMs": 48280
+  },
+  {
+    "text": "Ojo,",
+    "startMs": 48760,
+    "endMs": 48960
+  },
+  {
+    "text": "sin",
+    "startMs": 49140,
+    "endMs": 49180
+  },
+  {
+    "text": "esa",
+    "startMs": 49180,
+    "endMs": 49420
+  },
+  {
+    "text": "frontera",
+    "startMs": 49420,
+    "endMs": 49900
+  },
+  {
+    "text": "ni",
+    "startMs": 49900,
+    "endMs": 50200
+  },
+  {
+    "text": "pruebas",
+    "startMs": 50200,
+    "endMs": 50520
+  },
+  {
+    "text": "estrictas,",
+    "startMs": 50520,
+    "endMs": 51200
+  },
+  {
+    "text": "los",
+    "startMs": 51680,
+    "endMs": 51760
+  },
+  {
+    "text": "agentes",
+    "startMs": 51760,
+    "endMs": 52180
+  },
+  {
+    "text": "multiplican",
+    "startMs": 52180,
+    "endMs": 52940
+  },
+  {
+    "text": "la",
+    "startMs": 52940,
+    "endMs": 53180
+  },
+  {
+    "text": "deuda",
+    "startMs": 53180,
+    "endMs": 53480
+  },
+  {
+    "text": "técnica",
+    "startMs": 53480,
+    "endMs": 53820
+  },
+  {
+    "text": "más",
+    "startMs": 53820,
+    "endMs": 54100
+  },
+  {
+    "text": "rápido",
+    "startMs": 54100,
+    "endMs": 54400
+  },
+  {
+    "text": "que",
+    "startMs": 54400,
+    "endMs": 54620
+  },
+  {
+    "text": "tu",
+    "startMs": 54620,
+    "endMs": 54760
+  },
+  {
+    "text": "auditoría.",
+    "startMs": 54760,
+    "endMs": 55300
+  },
+  {
+    "text": "¿Sigues",
+    "startMs": 55300,
+    "endMs": 55900
+  },
+  {
+    "text": "manteniendo",
+    "startMs": 55900,
+    "endMs": 56420
+  },
+  {
+    "text": "pipelines",
+    "startMs": 56420,
+    "endMs": 56760
+  },
+  {
+    "text": "enormes",
+    "startMs": 56760,
+    "endMs": 57500
+  },
+  {
+    "text": "o",
+    "startMs": 57500,
+    "endMs": 57680
+  },
+  {
+    "text": "ya",
+    "startMs": 57680,
+    "endMs": 57840
+  },
+  {
+    "text": "estás",
+    "startMs": 57840,
+    "endMs": 58060
+  },
+  {
+    "text": "borrando",
+    "startMs": 58060,
+    "endMs": 58460
+  },
+  {
+    "text": "capas",
+    "startMs": 58460,
+    "endMs": 59040
+  },
+  {
+    "text": "con",
+    "startMs": 59040,
+    "endMs": 59240
+  },
+  {
+    "text": "modelos",
+    "startMs": 59240,
+    "endMs": 59860
+  },
+  {
+    "text": "nuevos?",
+    "startMs": 59860,
+    "endMs": 60040
+  },
+  {
+    "text": "Te",
+    "startMs": 61160,
+    "endMs": 61360
+  },
+  {
+    "text": "leo",
+    "startMs": 61360,
+    "endMs": 61560
+  },
+  {
+    "text": "en",
+    "startMs": 61560,
+    "endMs": 61660
+  },
+  {
+    "text": "los",
+    "startMs": 61660,
+    "endMs": 61680
+  },
+  {
+    "text": "comentarios.",
+    "startMs": 61680,
+    "endMs": 62040
+  }
+]
