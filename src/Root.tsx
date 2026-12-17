@@ -20,6 +20,7 @@ import { SendrixSecurityReel } from "./SendrixSecurityReel";
 import { SendrixPricingReel } from "./SendrixPricingReel";
 import { AgentesBrainVsHandsReel } from "./AgentesBrainVsHandsReel";
 import { AgentesSinPipelinesGigantesReel } from "./AgentesSinPipelinesGigantesReel";
+import { CiberdefensaAgenticaYApiSecurityReel } from "./CiberdefensaAgenticaYApiSecurityReel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -252,6 +253,14 @@ export const RemotionRoot: React.FC = () => {
         id="AgentesSinPipelinesGigantesReel"
         component={AgentesSinPipelinesGigantesReel}
         durationInFrames={1871}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CiberdefensaAgenticaYApiSecurityReel"
+        component={CiberdefensaAgenticaYApiSecurityReel}
+        durationInFrames={1866}
         fps={30}
         width={1080}
         height={1920}
